@@ -1,4 +1,4 @@
-Short overview on hot to set up the NaoTH project:  
+Short overview on how to set up the NaoTH project:  
 
 ### Basic ###
 1. [NaoTH Setup](https://github.com/BerlinUnited/NaoTHDoc/wiki/NaoTH-Setup)
