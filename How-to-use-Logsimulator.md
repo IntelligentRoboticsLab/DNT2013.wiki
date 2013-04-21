@@ -7,7 +7,7 @@ Inside `dist/Native`: `$ ln -s ../../Config Config`
 2. place *.log file in "NaoTHSoccer/dist/Native/" (you can find one in the binaries in "NaoTH2011-bin/log/goto_ball_near_goal.log" from [humboldt test release download](http://www2.informatik.hu-berlin.de/~naoth/release_test/) ) 
 
 ## Usage:
-1. run $./logsimulator goto_ball_near_goal.log
-2. start RobotControl 
-3. connect to localhost
+1. run `$ ./logsimulator goto_ball_near_goal.log`
+2. start RobotControl from the root folder of the repository `$ sh robotControl.sh`
+3. connect to `localhost`
 You should be able to access simulated sensory input data now.
