@@ -2,6 +2,8 @@ Logsimulator is a software that reproduces data inputs from the robot from its c
 
 ## Setup:
 1. copy "Config" folder from NaoTHSoccer to "NaoTHSoccer/dist/Native/"
+or create a link in dist/Native:
+Inside dist/Native: $ `ln -s ../../Config Config`
 2. place *.log file in "NaoTHSoccer/dist/Native/" (you can find one in the binaries in "NaoTH2011-bin/log/goto_ball_near_goal.log" from [humboldt test release download](http://www2.informatik.hu-berlin.de/~naoth/release_test/) ) 
 
 ## Usage:
