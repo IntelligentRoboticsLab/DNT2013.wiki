@@ -29,7 +29,8 @@ In the current code, a goalie distinguishes between three situations:
 * Ball inside penalty area 
 * Ball outside penalty area
 
-To check whether a ball is approaching, head motion (and speed) is used - and not ball location/speed. 
-
+A few remarks:
+* To check whether a ball is approaching, head motion (and speed) is used - and not ball location/speed. 
+* Field dimensions are almost always hardcoded.
 
 
