@@ -9,3 +9,4 @@ Short overview on how to set up the NaoTH project:
 
 ### Advanced ###
 1. [Set up the Binary on the Nao](https://github.com/BerlinUnited/NaoTHDoc/wiki/Setup-the-Binary-on-the-Nao)
+2. [XABSL: Robot Behavior](https://github.com/IntelligentRoboticsLab/dnt/wiki/XABSL:-Robot-Behavior)
