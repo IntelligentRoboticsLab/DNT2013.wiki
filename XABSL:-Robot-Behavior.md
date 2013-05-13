@@ -1,0 +1,35 @@
+# Using XABSL
+To describe robot behavior in a concise manner, the Extensible Agent Behavior Specification Language is used (see [this page](http://www.xabsl.de/)) for more information). Before you read any further, it is important to know that XABSL divides behavior into four separate concepts:
+1. Agents, which contains behavior models called options.
+2. Options are finite state machines which specify these behavior models.
+3. States of an option define the actions that are active, i.e. being executed.
+4. Decision trees handle state transitions. 
+
+In the behavior editor, Options are indicated by squares, States by circles.
+
+Any option can ask to be called with arguments by indicating field variables with a '@'. For example:
+
+    option perform_omnidirectional_kick
+    {
+        /** Distance to the ball */
+        float @distance [mm];
+     }
+
+can be called from any other option as
+
+    perform_omnidirectional_kick(distance = 190)
+
+
+## XABSL and Berlin United
+The main agent is _spl\_play\_soccer_. This agent calls the option _initial\_ready\_set\_play_, from where the lower-level behaviors are called. After initial calibration, the option _spl\_decide\_role specifies which robot should execute which behavior. It is in this option that the strategy can be altered without breaking the gamestate transitions.
+
+### The goalie
+In the current code, a goalie distinguishes between three situations:
+* Out of position 
+* Ball inside penalty area 
+* Ball outside penalty area
+
+To check whether a ball is approaching, head motion (and speed) is used - and not ball location/speed. 
+
+
+
