@@ -125,7 +125,7 @@
     </tr>
     <tr>
       <td>nao1</td>
-      <td>NaoQi + NaoTH</td>
+      <td>NaoQi</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
@@ -139,21 +139,21 @@
     </tr>
     <tr>
       <td>nao3</td>
-      <td>NaoQi + NaoTH</td>
+      <td>NaoQi</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao4</td>
-      <td>NaoQi + NaoTH</td>
+      <td>??? (issue #1)</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao5</td>
-      <td>NaoQi + NaoTH</td>
+      <td>NaoQi</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
