@@ -95,7 +95,7 @@
   <thead>
     <tr>
       <td>Name</td>
-      <td>Serial number</td>
+      <td>Software</td>
       <td>Version</td>
       <td>Status</td>
       <td>Note</td>
@@ -104,84 +104,84 @@
   <tbody>
     <tr>
       <td>Bleu</td>
-      <td></td>
+      <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>Rouge</td>
-      <td></td>
+      <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>Laser</td>
-      <td></td>
+      <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
       <td>Has a Hokuyo Laser Range Finder attached</td>
     </tr>
     <tr>
       <td>nao1</td>
-      <td></td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao2</td>
-      <td></td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao3</td>
-      <td></td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao4</td>
-      <td></td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao5</td>
-      <td></td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao6</td>
-      <td></td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao7</td>
-      <td></td>
+      <td>NaoQi</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao8</td>
-      <td></td>
+      <td>NaoQi + broken NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>nao9</td>
-      <td></td>
+      <td>NaoQi</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
