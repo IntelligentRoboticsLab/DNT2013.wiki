@@ -1,3 +1,5 @@
+[Nao administration] contains info on all robots we use.
+
 Short overview on how to set up the NaoTH project:  
 
 ### Basic ###
