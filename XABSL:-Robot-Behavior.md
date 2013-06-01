@@ -34,7 +34,19 @@ A few remarks:
 * To check whether a ball is approaching, head motion (and speed) is used - and not ball location/speed. 
 * Field dimensions are almost always hardcoded.
 
-## Compilation
+### Adding options (behavior)
+To add custom options, follow these three steps:
+   
+  1. Create a new .xabsl file (choose a fitting name for your option!) and save it in the correct folder - for example, goalie-related stuff goes in folder `Options/Soccer/Goalie`.
+  
+  2. Make sure it is included in the agents.xabsl file.
+  
+  3. Call your option from higher-level options, as if it were a function ( `<name>();` ). 
+ 
+  4. Compile the behavior! Note that reloading the agents.xabsl file may be necessary as well.
+
+
+### Compilation
 From https://github.com/BerlinUnited/NaoTHDoc/wiki/How-to-compile-XABSL-Behavior:
 
   1. Set default compilation path (obligatory) -
