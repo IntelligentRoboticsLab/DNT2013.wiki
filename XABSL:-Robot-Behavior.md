@@ -34,4 +34,25 @@ A few remarks:
 * To check whether a ball is approaching, head motion (and speed) is used - and not ball location/speed. 
 * Field dimensions are almost always hardcoded.
 
+## Compilation
+From https://github.com/BerlinUnited/NaoTHDoc/wiki/How-to-compile-XABSL-Behavior:
 
+  1. Set default comipation path (recommended)
+    in XabslEditor click `Edit->Options`
+    set the `Default comipation path` to following path: 
+`
+<naoth project path>/NaoTHSoccer/Config
+`
+
+ 2. Compile behavior
+    in XabslEditor click `open file`
+    navigate to following subdirectory in your project directory:
+`
+NaoTHSoccer/Source/Core/Cognition/Modules/BehaviorControl/XABSLBehaviorControl
+`
+    select agents.xabsl and open it
+    click `Compile Behavior`
+
+The compiler creates a file with the name behavior-ic.dat and copy it to the directory `NaoTHSoccer/Config`.
+
+**Note:** for the compilation process it doesn't matter which *.xabsl files of the behavior is opened.
