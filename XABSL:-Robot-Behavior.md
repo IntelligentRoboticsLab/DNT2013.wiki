@@ -44,7 +44,7 @@ From https://github.com/BerlinUnited/NaoTHDoc/wiki/How-to-compile-XABSL-Behavior
 <naoth project path>/NaoTHSoccer/Config
 `
 
- 2. Compile behavior
+  2. Compile behavior
     in XabslEditor click `open file`
     navigate to following subdirectory in your project directory:
 `
