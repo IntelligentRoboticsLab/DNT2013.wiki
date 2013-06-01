@@ -55,5 +55,6 @@ NaoTHSoccer/Source/Core/Cognition/Modules/BehaviorControl/XABSLBehaviorControl
 
 The compiler creates a file with the name behavior-ic.dat and copy it to the directory `NaoTHSoccer/Config`.
 
-**Note:** for the compilation process it doesn't matter which *.xabsl files of the behavior is opened.
-**Note2:** If the default path is not set, you may risk overwriting existing .xabsl files.
+**Note:** for the compilation process it doesn't matter which \*.xabsl files of the behavior is opened.
+
+**Note2:** If the default path is not set, you may risk overwriting existing \*.xabsl files.
