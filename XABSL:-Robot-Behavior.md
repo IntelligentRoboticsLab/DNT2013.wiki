@@ -47,7 +47,7 @@ To add custom options, follow these three steps:
 
 
 ### Compilation
-From https://github.com/BerlinUnited/NaoTHDoc/wiki/How-to-compile-XABSL-Behavior:
+From https://github.com/BerlinUnited/NaoTHDoc/wiki/How-to-compile-XABSL-Behavior :
 
   1. Set default compilation path (obligatory) -
     in XabslEditor click `Edit->Options`
