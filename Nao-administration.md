@@ -174,7 +174,7 @@
     </tr>
     <tr>
       <td>nao8</td>
-      <td>NaoQi + broken NaoTH</td>
+      <td>NaoQi</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
