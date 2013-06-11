@@ -20,7 +20,7 @@ BEGIN_DECLARE_MODULE(MyModule)
  REQUIRE(FrameInfo)
 END_DECLARE_MODULE(MyModule)
 
-class MyModule: public ModMyModule
+class MyModule: public MyModuleBase
 {
 public:
  MyModule();
@@ -69,6 +69,8 @@ Register your module by adding the following line in the `init` method
 REGISTER_MODULE(MyModule);
 ```
 **Note:** the order of the registration defines the order of the execution of the modules. Make sure your module is executed in the correct order.
+
+Also, don't forget to enable your module in the config (`modulename=true` in `modules.cfg`).
 
 ## Step 3: Regenerate the Project ##
 Close your IDE and regenerate the project files as described in [Generate Project Files](Generate-Project-Files).
