@@ -13,14 +13,14 @@
     <tr>
       <td>Bleu</td>
       <td>ALDR0902C0100397</td>
-      <td>H25, old</td>
+      <td>H25, v3+</td>
       <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>Rouge</td>
       <td>ALDR0902C0100353 </td>
-      <td>H25, old</td>
+      <td>H25, v3+</td>
       <td>At lab</td>
       <td></td>
     </tr>
