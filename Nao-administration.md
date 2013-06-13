@@ -21,7 +21,7 @@
       <td>Rouge</td>
       <td>ALDR0902C0100353 </td>
       <td>H25, v3+</td>
-      <td>At lab</td>
+      <td>At lab; "does not work" according to Arnoud</td>
       <td></td>
     </tr>
     <tr>
@@ -35,7 +35,7 @@
       <td>green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
+      <td>At lab; RShoulderPitch does not work</td>
       <td>Old name: Henk</td>
     </tr>
     <tr>
@@ -56,7 +56,7 @@
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>At lab; screws in battery lid need replacing</td>
+      <td>At lab; screws in battery lid need replacing; LeftBumper does not react</td>
       <td>Old name: Duncan</td>
     </tr>
     <tr>
