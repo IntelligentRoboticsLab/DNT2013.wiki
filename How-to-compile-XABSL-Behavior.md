@@ -4,7 +4,7 @@ XABSL stands for [Extensible Agent Behavior Specification Language](http://www.x
 
  1. The XabslEditor is a graphical editor for the XABSL. It is implemented in Java and should run on every platform that supports Java (Windows, Linux, Mac, ...). The source and the precompiled binary (*.jar) of the XabsEditor can be downloaded [here](https://launchpad.net/xabsleditor). The source is organized in a NetBeans project. Download the source and build it in NetBeans or download the binary directly and run the XabsEditor. 
 
- 2. Set default comipation path
+ 2. Set default compilation path
     in XabslEditor click `Edit->Options`
     set the `Default comipation path` to following path: 
 `
