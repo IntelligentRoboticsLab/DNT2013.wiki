@@ -49,7 +49,7 @@
       <td>purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
+      <td>At lab; broken neck motors</td>
       <td>Old name: BugsBunny</td>
     </tr>
     <tr>
