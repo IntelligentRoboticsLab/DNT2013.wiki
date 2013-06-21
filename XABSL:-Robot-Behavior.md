@@ -16,25 +16,30 @@ Any option can ask to be called with arguments by indicating field variables wit
         float @distance [mm];
      }
 
-can be called from any other option as
+This option can be called from any other option as
 
     perform_omnidirectional_kick(distance = 190)
 
+## The process
+XABSL code is called iteratively. As it is a finite state machine, there are no while/for loops, just states and transitions.
 
-## XABSL and Berlin United
+The behavior receives in- and output through _symbols_. Each symbol declares variables (float, bool or enum) that correspond to variables or function calls in cpp files. By specifying whether these variables are input or output, XABSL will know whether to get the value of these variables beforehand, or if it has to send the value of these variables to a corresponding variable on cpp side. Note that in the XABSL-files input variables must **never** be set, and output variables may **never** be used in logic statements.
+
+On the cpp side, the input and output variables are fed to XABSL on every iteration. Any variables that are used in XABSL must be registered on this side.
+
+So, the process can be described like this:
+    
+    iteration  |   CPP                    XABSL
+       t       |            -- input -->   
+               |                          decisionmaking   
+               |            <-- output --
+               |  framework
+       t+1     |            -- input --> 
+
+# XABSL and Berlin United
 The main agent is _spl\_play\_soccer_. This agent calls the option _initial\_ready\_set\_play_, from where the lower-level behaviors are called. After initial calibration, the option _spl\_decide\_role specifies which robot should execute which behavior. It is in this option that the strategy can be altered without breaking the gamestate transitions.
 
-### The goalie
-In the current code, a goalie distinguishes between three situations:
-* Out of position 
-* Ball inside penalty area 
-* Ball outside penalty area
-
-A few remarks:
-* To check whether a ball is approaching, head motion (and speed) is used - and not ball location/speed. 
-* Field dimensions are almost always hardcoded.
-
-### Adding options (behavior)
+## Adding options (behavior)
 To add custom options, follow these steps:
    
   1. Create a new .xabsl file (choose a fitting name for your option!) and save it in the correct folder - for example, goalie-related stuff goes in folder `Options/Soccer/Goalie`.
