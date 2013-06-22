@@ -8,6 +8,7 @@ Short overview on how to set up the NaoTH project:
 3. [[Create a Module]]
 4. [[How to compile XABSL Behavior]]
 5. [How setup and use Logfile Simulator](https://github.com/IntelligentRoboticsLab/dnt/wiki/How-to-use-Logsimulator)
+6. [How to use Simspark simulator](https://github.com/IntelligentRoboticsLab/dnt/wiki/SimSpark)
 
 ### Advanced ###
 1. [[Setup the Binary on the Nao]]
