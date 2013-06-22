@@ -7,7 +7,7 @@ Short overview on how to set up the NaoTH project:
 2. [[Generate Project Files and Build]]
 3. [[Create a Module]]
 4. [[How to compile XABSL Behavior]]
-5. [How setup and use Logfile Simulator](How-to-use-Logsimulator)
+5. [[How setup and use Logfile Simulator]](How-to-use-Logsimulator)
 
 ### Advanced ###
 1. [[Setup the Binary on the Nao]]
