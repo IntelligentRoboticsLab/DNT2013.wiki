@@ -48,26 +48,4 @@ To add custom options, follow these steps:
   4. Compile the behavior! Note that reloading the agents.xabsl file may be necessary for changes to take effect.
 
 ### Compilation
-From https://github.com/BerlinUnited/NaoTHDoc/wiki/How-to-compile-XABSL-Behavior :
-
-  1. Set default compilation path (obligatory) -
-    in XabslEditor click `Edit->Options`
-    set the `Default comipation path` to following path: 
-`
-<naoth project path>/NaoTHSoccer/Config
-`
-
-  2. Compile behavior - 
-    in XabslEditor click `open file`
-    navigate to following subdirectory in your project directory:
-`
-NaoTHSoccer/Source/Core/Cognition/Modules/BehaviorControl/XABSLBehaviorControl
-`
-    select agents.xabsl and open it
-    click `Compile Behavior`
-
-The compiler creates a file with the name behavior-ic.dat and copy it to the directory `NaoTHSoccer/Config`.
-
-**Note:** for the compilation process it doesn't matter which \*.xabsl files of the behavior is opened.
-
-**Note2:** If the default path is not set, you may risk overwriting existing \*.xabsl files.
+See [this page](https://github.com/IntelligentRoboticsLab/dnt/wiki/How-to-compile-XABSL-Behavior).
