@@ -1,6 +1,10 @@
 ## Ubuntu/Mint standard instructions.
 To install simspark on Ubuntu or Mint, follow the instructions at [The SimSpark installation guide](http://simspark.sourceforge.net/wiki/index.php/Installation_on_Linux#Ubuntu) (add the ppa and update).
 
+For Simspark-SPL (by NAOTH), add [these packages](https://launchpad.net/~xu-informatik/+archive/simspark-spl) or build the project from [source](https://github.com/xuyuan/SimSpark-SPL) after installing dependencies:
+
+`apt-get install g++ subversion cmake libfreetype6-dev libode0-dev libsdl-dev ruby1.8 ruby1.8-dev libdevil-dev libboost-dev libboost-thread-dev libboost-regex-dev` 
+
 ### Known issues:
 If you are using Mint 15, updating the repositories may not work. To fix this, edit /etc/apt/sources.list.d/gnurubuntu-rubuntu-raring.list to change 'raring' to 'quantal', update again and install
 
