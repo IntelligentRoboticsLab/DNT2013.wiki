@@ -3,7 +3,8 @@ To install simspark on Ubuntu or Mint, follow the instructions at [The SimSpark 
 
 For Simspark-SPL (by NAOTH), add [these packages](https://launchpad.net/~xu-informatik/+archive/simspark-spl) or build the project from [source](https://github.com/xuyuan/SimSpark-SPL) after installing dependencies:
 
-`apt-get install g++ subversion cmake libfreetype6-dev libode0-dev libsdl-dev ruby1.8 ruby1.8-dev libdevil-dev libboost-dev libboost-thread-dev libboost-regex-dev` 
+`apt-get install g++ subversion cmake libfreetype6-dev libode-dev libsdl-dev ruby1.8 ruby1.8-dev `
+`libdevil-dev libboost-dev libboost-thread-dev libboost-regex-dev` 
 
 For rcssserver3d, use:
 
