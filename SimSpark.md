@@ -11,7 +11,7 @@ For rcssserver3d and simpark from packages, use:
     sudo add-apt-repository ppa:xu-informatik/simspark-spl
     sudo apt-get update
     sudo apt-get install rcssserver3d-spl 
-    sudo apt-get install simspark-spl
+    sudo apt-get install spark-spl
 
 ### Known issues:
 If you are using Mint 15, updating the repositories may not work. To fix this, edit /etc/apt/sources.list.d/gnurubuntu-rubuntu-raring.list to change 'raring' to 'quantal', update again and install
