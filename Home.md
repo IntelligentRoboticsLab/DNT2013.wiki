@@ -14,6 +14,9 @@ Short overview on how to set up the NaoTH project:
 1. [[Setup the Binary on the Nao]]
 2. [[XABSL: Robot Behavior]]
 
+## Settings ##
+1. [[EyeColors]]
+
 ### Team Report Humboldt ###
 1. [Team Report Humboldt 2010](http://www.naoteamhumboldt.de/wp-content/uploads/2010/02/NaoTH10Description.pdf)
 2. [Team Report Humboldt 2009](http://www.naoteamhumboldt.de/wp-content/uploads/2010/02/NaoTH09Report_final.pdf)
