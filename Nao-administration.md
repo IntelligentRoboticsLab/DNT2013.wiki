@@ -146,7 +146,7 @@
     </tr>
     <tr>
       <td>nao4</td>
-      <td>??? (issue #1)</td>
+      <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
       <td></td>
