@@ -42,7 +42,7 @@
       <td>magenta</td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
-      <td>At lab)</td>
+      <td>At lab</td>
       <td>Old name: Wind</td>
     </tr>
     <tr>
