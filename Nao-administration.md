@@ -35,35 +35,35 @@
       <td>green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>At lab; RShoulderPitch does not work</td>
+      <td>At lab</td>
       <td>Old name: Henk</td>
     </tr>
     <tr>
       <td>magenta</td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
-      <td>Boxed; broken LElbowJaw (issue #6)</td>
+      <td>At lab)</td>
       <td>Old name: Wind</td>
     </tr>
     <tr>
       <td>purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>At lab; broken neck motors</td>
+      <td>At lab</td>
       <td>Old name: BugsBunny</td>
     </tr>
     <tr>
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>At lab; screws in battery lid need replacing; LeftBumper does not react</td>
+      <td>At lab</td>
       <td>Old name: Duncan</td>
     </tr>
     <tr>
       <td>yellow</td>
       <td>ALDR1108E003051</td>
       <td>H21</td>
-      <td>Boxed; broken RAnklePitch motor (issue #11)</td>
+      <td>At lab</td>
       <td>Delft robot</td>
     </tr>
     <tr>
