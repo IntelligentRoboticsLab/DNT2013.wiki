@@ -95,6 +95,7 @@
   <thead>
     <tr>
       <td>Name</td>
+      <td>Serial number</td>
       <td>Software</td>
       <td>Version</td>
       <td>Status</td>
@@ -104,6 +105,7 @@
   <tbody>
     <tr>
       <td>Bleu</td>
+      <td>(stuck on body)</td>
       <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
@@ -111,6 +113,7 @@
     </tr>
     <tr>
       <td>Rouge</td>
+      <td>ALDE000026B05</td>
       <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
@@ -118,6 +121,7 @@
     </tr>
     <tr>
       <td>Laser</td>
+      <td>ALDE000026B06</td>
       <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
@@ -125,6 +129,7 @@
     </tr>
     <tr>
       <td>nao1</td>
+      <td>ALDT1109F003035</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -132,6 +137,7 @@
     </tr>
     <tr>
       <td>nao2</td>
+      <td>ALDT1109F003084</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -139,6 +145,7 @@
     </tr>
     <tr>
       <td>nao3</td>
+      <td>ALDT1109F003034</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -146,6 +153,7 @@
     </tr>
     <tr>
       <td>nao4</td>
+      <td>ALDT1109F003034</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -153,6 +161,7 @@
     </tr>
     <tr>
       <td>nao5</td>
+      <td>ALDT1109F002966</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -160,6 +169,7 @@
     </tr>
     <tr>
       <td>nao6</td>
+      <td>ALDT1109F003087</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -167,6 +177,7 @@
     </tr>
     <tr>
       <td>nao7</td>
+      <td>ALDT1109F003036</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -174,6 +185,7 @@
     </tr>
     <tr>
       <td>nao8</td>
+      <td>ALDT1109F004506</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -181,6 +193,7 @@
     </tr>
     <tr>
       <td>nao9</td>
+      <td></td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
