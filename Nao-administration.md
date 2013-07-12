@@ -28,7 +28,7 @@
       <td>white</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>At lab; sticky chest button</td>
+      <td>At lab</td>
       <td>Old name: Overmind</td>
     </tr>
     <tr>
