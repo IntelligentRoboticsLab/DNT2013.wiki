@@ -185,7 +185,7 @@
     </tr>
     <tr>
       <td>nao8</td>
-      <td>ALDT1109F004506</td>
+      <td>ALDT1109F004505</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
@@ -193,7 +193,7 @@
     </tr>
     <tr>
       <td>nao9</td>
-      <td></td>
+      <td>ALDT1109F004506</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab</td>
