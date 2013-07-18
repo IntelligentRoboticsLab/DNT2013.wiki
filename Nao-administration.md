@@ -56,7 +56,7 @@
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
+      <td>To summer school in Bonn</td>
       <td>Old name: Duncan</td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@
       <td>red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>At lab</td>
+      <td>To summer school in Bonn</td>
       <td></td>
     </tr>
   </tbody>
@@ -132,7 +132,7 @@
       <td>ALDT1109F003035</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>To summer school in Bonn</td>
       <td></td>
     </tr>
     <tr>
@@ -188,7 +188,7 @@
       <td>ALDT1109F004505</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>To summer school in Bonn</td>
       <td></td>
     </tr>
     <tr>
