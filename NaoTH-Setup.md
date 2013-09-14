@@ -63,7 +63,7 @@
   - download the full naoth tool chain and extract it to your project directory  
   [NaoTHToolChain_Ubuntu64.tar.xz](http://www2.informatik.hu-berlin.de/%7Enaoth/ressources/toolchains/NaoTHToolChain_Ubuntu64_453.tar.xz) - (unpack with: `tar -xkJf <Archiv>`)
   - set up the pathes and compile libs
-     - **easy:** run the `setup.sh`
+     - **easy:** run the `setup.sh`, say yes to everything.
      - **custom:** see point 3.
   - switch to `<repository>/NaoTHSoccer/Make`  
     - run `premake4 qtc` to generate your Qt Creator project files  
