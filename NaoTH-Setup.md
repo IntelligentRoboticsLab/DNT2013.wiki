@@ -68,6 +68,7 @@
   - switch to `<repository>/NaoTHSoccer/Make`  
     - run `premake4 qtc` to generate your Qt Creator project files  
       **Note:** the generated project files are in `<repository>/NaoTHSoccer/build`
+    - Chmod 755 the generate.qtc.sh file and run it.
     - open the file and `NaoTHSoccer.creator` and `LogSimulator.creator`
   - now you are ready to compile and run the project
     - newer glib versions may cause deprecated-declaration warnings. Add -Wno-deprecated-declarations to buildoptions in `<repository>/NaoTHSoccer/Make/premake4.lua` (line 109)
