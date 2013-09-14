@@ -61,7 +61,7 @@
  2. (Linux - Ubuntu 12.10 64 Bit)
   - **For Upgrade:** In repository execute `bzr clean-tree --ignored`
   - download the full naoth tool chain and extract it to your project directory  
-  [NaoTHToolChain_Ubuntu64.tar.xz](http://www2.informatik.hu-berlin.de/~naoth/ressources/toolchains/NaoTHToolChain_Ubuntu64.tar.xz) - (unpack with: `tar -xkJf <Archiv>`)
+  [NaoTHToolChain_Ubuntu64.tar.xz](http://www2.informatik.hu-berlin.de/%7Enaoth/ressources/toolchains/NaoTHToolChain_Ubuntu64_453.tar.xz) - (unpack with: `tar -xkJf <Archiv>`)
   - set up the pathes and compile libs
      - **easy:** run the `setup.sh`
      - **custom:** see point 3.
