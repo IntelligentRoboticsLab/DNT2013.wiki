@@ -54,7 +54,6 @@
      - **custom:** see point 3.
   - switch to `<repository>/NaoTHSoccer/Make`  
      - run `generate.vcproj2010.bat` to generate your project files
-     - run generateMakefile.sh to generate the project's makefiles
       **Note:** the generated project files are in `<repository>/NaoTHSoccer/build`
      - open the file `NaoTHSoccer.sln`
   - now you are ready to compile and run the project
@@ -70,6 +69,7 @@
     - run `premake4 qtc` to generate your Qt Creator project files  
       **Note:** the generated project files are in `<repository>/NaoTHSoccer/build`
     - Chmod 755 the generate.qtc.sh file and run it.
+    - run generateMakefile.sh to generate the project's makefiles
     - open the file and `NaoTHSoccer.creator` and `LogSimulator.creator`
   - now you are ready to compile and run the project
     - newer glib versions may cause deprecated-declaration warnings. Add -Wno-deprecated-declarations to buildoptions in `<repository>/NaoTHSoccer/Make/premake4.lua` (line 109)
