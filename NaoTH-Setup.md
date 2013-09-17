@@ -53,7 +53,8 @@
      - **easy:** run the `setup.bat` as Administrator
      - **custom:** see point 3.
   - switch to `<repository>/NaoTHSoccer/Make`  
-     - run `generate.vcproj2010.bat` to generate your project files  
+     - run `generate.vcproj2010.bat` to generate your project files
+     - run generateMakefile.sh to generate the project's makefiles
       **Note:** the generated project files are in `<repository>/NaoTHSoccer/build`
      - open the file `NaoTHSoccer.sln`
   - now you are ready to compile and run the project
