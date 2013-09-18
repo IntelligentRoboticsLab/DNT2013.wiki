@@ -70,6 +70,7 @@
       **Note:** the generated project files are in `<repository>/NaoTHSoccer/build`
     - Chmod 755 the generate.qtc.sh file and run it.
     - run generateMakefile.sh to generate the project's makefiles
+    - In the makefile created in the build/ folder, look for the PROJECTS line (near the top). Comment out all projects but NaoTHSoccer, NaoTHCommons and LogSimulator.
     - open the file and `NaoTHSoccer.creator` and `LogSimulator.creator`
   - now you are ready to compile and run the project
     - newer glib versions may cause deprecated-declaration warnings. Add -Wno-deprecated-declarations to buildoptions in `<repository>/NaoTHSoccer/Make/premake4.lua` (line 109)
