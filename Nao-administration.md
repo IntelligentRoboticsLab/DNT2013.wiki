@@ -180,7 +180,7 @@
       <td>ALDT1109F003036</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>Back to Delft</td>
       <td></td>
     </tr>
     <tr>
