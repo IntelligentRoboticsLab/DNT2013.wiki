@@ -70,7 +70,7 @@
       <td>orange</td>
       <td>ALDR1109F002910</td>
       <td>H21</td>
-      <td>At lab</td>
+      <td>Back to Delft</td>
       <td>Delft robot</td>
     </tr>
     <tr>
