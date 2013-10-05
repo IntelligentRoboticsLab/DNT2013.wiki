@@ -104,5 +104,5 @@
 LINK : fatal error LNK1123: Fehler bei der Konvertierung in COFF: Datei ist ungültig oder beschädigt.
 ``
    - Solution: 
-     - installing the Service Pack 1 for Visual Stusio 2010 should help
-     - if not, the only known soluion is to *completely uninstall and install Visual Studio 2010 plus Service Pack 1* 
+     - installing the Service Pack 1 for Visual Studio 2010 should help
+     - if not, the only known solution is to *completely uninstall and install Visual Studio 2010 plus Service Pack 1* 
