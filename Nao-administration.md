@@ -84,7 +84,7 @@
       <td>red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>To summer school in Bonn</td>
+      <td>Broken Neck (from reopening RoboLab)</td>
       <td></td>
     </tr>
   </tbody>
