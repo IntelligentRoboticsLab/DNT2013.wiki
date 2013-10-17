@@ -63,7 +63,7 @@
       <td>yellow</td>
       <td>ALDR1108E003051</td>
       <td>H21</td>
-      <td>At lab</td>
+      <td>Back to Delft</td>
       <td>Delft robot</td>
     </tr>
     <tr>
