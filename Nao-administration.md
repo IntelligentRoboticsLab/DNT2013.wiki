@@ -178,7 +178,7 @@
     <tr>
       <td>nao7</td>
       <td>ALDT1109F003036</td>
-      <td>NaoQi + NaoTH</td>
+      <td>NaoQi v1.14.5</td>
       <td>v4</td>
       <td>Back to Delft</td>
       <td></td>
