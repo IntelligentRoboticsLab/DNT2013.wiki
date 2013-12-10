@@ -111,6 +111,8 @@ LINK : fatal error LNK1123: Fehler bei der Konvertierung in COFF: Datei ist ung√
 ## Addendum, by Eugenio ##
 The real compiling for the project, hopefully, is actually done with:
 
+- Go to dnt/
+- Run naoqisdk.sh to get the Nao libraries.
 - Go into NaoTHSoccer/Make
 - Run premake4 --platform=Nao gmake
 - Go in NaoTHSoccer/Build
