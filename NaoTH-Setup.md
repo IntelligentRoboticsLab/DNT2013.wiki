@@ -106,3 +106,12 @@ LINK : fatal error LNK1123: Fehler bei der Konvertierung in COFF: Datei ist ung√
    - Solution: 
      - installing the Service Pack 1 for Visual Studio 2010 should help
      - if not, the only known solution is to *completely uninstall and install Visual Studio 2010 plus Service Pack 1* 
+
+
+## Addendum, by Eugenio ##
+The real compiling for the project, hopefully, is actually done with:
+
+- Go into NaoTHSoccer/Make
+- Run premake4 --platform=Nao gmake
+- Go in NaoTHSoccer/Build
+- Run make -R config=optdebugnao
