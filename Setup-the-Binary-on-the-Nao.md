@@ -3,7 +3,6 @@
 
 
 
-
 ## With NaoSCP (we can do 8 robots in half an hour version) ##
 * connect to the robot: $ ssh nao@nao.local 
 * password nao
@@ -13,7 +12,10 @@
 * press initialize robot system
 * select path to nao toolchain
 * put in robot's ip from ifconfig on the robot
-* enjoy
+* on the robot $ nao stop
+* $ nao start
+* $ naoth start
+* if all this works, enjoy
 
 
 **NOTE:** this tutorial is not tested yet!!!
