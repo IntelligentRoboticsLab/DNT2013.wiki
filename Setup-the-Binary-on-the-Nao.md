@@ -9,7 +9,7 @@ As the result you should have a library `naosmal.so` and an executable `naoth` i
 
 ### Copy the binaries on the robot ###
 Connect to the robot as the user `Nao`and copy both binaries to the directory `/home/nao/bin` on the robot.
-Copy command using scp on linux of cygwin (to be executed in the directory `NaoTHSoccer/dist`):
+Copy command using scp on linux of cygwin (to be executed in the directory `NaoTHSoccer/dist/Nao`):
 ```sh
 scp ./naosmal.so nao@192.168.13.66:/home/nao/bin
 scp ./naoth nao@192.168.13.66:/home/nao/bin
