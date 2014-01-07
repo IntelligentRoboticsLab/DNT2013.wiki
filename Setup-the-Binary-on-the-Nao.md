@@ -1,7 +1,22 @@
-**NOTE:** this tutorial is not tested yet!!!
 
-## With NaoSCP ##
-todo
+
+
+
+
+
+## With NaoSCP (we can do 8 robots in half an hour version) ##
+* connect to the robot: $ ssh nao@nao.local 
+* password nao
+* $ ifconfig
+* start naoscp
+* go to tab "Network configuration / Utilities "
+* press initialize robot system
+* select path to nao toolchain
+* put in robot's ip from ifconfig on the robot
+* enjoy
+
+
+**NOTE:** this tutorial is not tested yet!!!
 
 ## Manual setup (DRAFT)##
 Build the binaries for the Nao as described in [Generate Project Files and Build](https://github.com/mellmann/NaoTHDoc/wiki/Generate-Project-Files-and-Build). 
