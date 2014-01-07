@@ -115,7 +115,7 @@ The real compiling for the project, hopefully, is actually done with:
 - Run naoqisdk.sh to get the Nao libraries.
 - Go into NaoTHSoccer/Make
 - Run premake4 --platform=Nao gmake
-- Go in NaoTHSoccer/Build
+- Go in NaoTHSoccer/build
 - Run make -R config=optdebugnao
 
 Now in NaoTHSoccer/dist you should have the stuff you need. Now with NetBeans you can compile NaoSCP, which you can then use to transfer executables and all into the NAO.
