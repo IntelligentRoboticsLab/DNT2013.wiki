@@ -145,7 +145,7 @@
     </tr>
     <tr>
       <td>nao3</td>
-      <td>ALDT1109F003034</td>
+      <td>ALDT1109F003084</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>At lab; see [issue #63](https://github.com/IntelligentRoboticsLab/dnt/issues/63)</td>
