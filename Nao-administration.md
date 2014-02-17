@@ -21,7 +21,7 @@
       <td>Rouge</td>
       <td>ALDR0902C0100353 </td>
       <td>H25, v3+</td>
-      <td>At lab; "does not work" according to Arnoud</td>
+      <td>At lab; "does not work" according to Arnoud but Tai-Chi routine works fine (17-02-2014)</td>
       <td></td>
     </tr>
     <tr>
@@ -35,7 +35,7 @@
       <td>green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
+      <td>At Aldebaran</td>
       <td>Old name: Henk</td>
     </tr>
     <tr>
@@ -49,14 +49,14 @@
       <td>purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
+      <td>At Aldebaran</td>
       <td>Old name: BugsBunny</td>
     </tr>
     <tr>
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>To summer school in Bonn</td>
+      <td>At Aldebaran</td>
       <td>Old name: Duncan</td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@
       <td>red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>Broken Neck (from reopening RoboLab)</td>
+      <td>At Aldebaran for broken Neck (from reopening RoboLab)</td>
       <td></td>
     </tr>
   </tbody>
@@ -148,7 +148,7 @@
       <td>ALDT1109F003084</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>At lab; see [issue #63](https://github.com/IntelligentRoboticsLab/dnt/issues/63)</td>
+      <td>At Aldebaran for <a href="https://github.com/IntelligentRoboticsLab/dnt/issues/63">issue #63</a></td>
       <td></td>
     </tr>
     <tr>
@@ -156,7 +156,7 @@
       <td>ALDT1109F003034</td>
       <td>NaoQi</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>At Aldebaran for <a href="https://github.com/IntelligentRoboticsLab/dnt/issues/64">issue #64</a></td>
       <td></td>
     </tr>
     <tr>
@@ -188,7 +188,7 @@
       <td>ALDT1109F004505</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>To summer school in Bonn</td>
+      <td>At lab</td>
       <td></td>
     </tr>
     <tr>
