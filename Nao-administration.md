@@ -35,7 +35,7 @@
       <td>green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>At Aldebaran</td>
+      <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Should be tested with Adam-head</td>
       <td>Old name: Henk</td>
     </tr>
     <tr>
@@ -49,14 +49,14 @@
       <td>purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>At Aldebaran</td>
+      <td>Serviced in Feb 2014 by Aldebaran</td>
       <td>Old name: BugsBunny</td>
     </tr>
     <tr>
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>At Aldebaran</td>
+      <td>Serviced in Feb 2014 by Aldebaran</td>
       <td>Old name: Duncan</td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@
       <td>red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>At Aldebaran for broken Neck (from reopening RoboLab)</td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab)</td>
       <td></td>
     </tr>
   </tbody>
