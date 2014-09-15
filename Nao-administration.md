@@ -28,36 +28,36 @@
       <td>white</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
-      <td>Old name: Overmind</td>
+      <td>At lab. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing.</td>
+      <td>Old name: Overmind. Sept. 2014: Request for Pick-Up (without warranty).</td>
     </tr>
     <tr>
       <td>green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Should be tested with Adam-head</td>
-      <td>Old name: Henk</td>
+      <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Should be tested with Adam-head. Tested with Nao3 head: both hip gears broken.</td>
+      <td>Old name: Henk. Sept. 2014: Request for Pick-Up (without warranty).</td>
     </tr>
     <tr>
       <td>magenta</td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
-      <td>At lab</td>
-      <td>Old name: Wind</td>
+      <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips.</td>
+      <td>Old name: Wind. Sept. 2014: Request for Pick-Up (without warranty).</td>
     </tr>
     <tr>
       <td>purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>Serviced in Feb 2014 by Aldebaran</td>
-      <td>Old name: BugsBunny</td>
+      <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Does not turn on, but both hip gears do not look good</td>
+      <td>Old name: BugsBunny. Sept. 2014: Request for Pick-Up (without warranty).</td>
     </tr>
     <tr>
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>Serviced in Feb 2014 by Aldebaran</td>
-      <td>Old name: Duncan</td>
+      <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part spilts open) , left hip looks fishy.</td>
+      <td>Old name: Duncan. Warranty expired Jan 2014.</td>
     </tr>
     <tr>
       <td>yellow</td>
@@ -77,15 +77,15 @@
       <td>blue</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
-      <td>At lab</td>
-      <td></td>
+      <td>At lab. Tested Sept. 2014. Left hip gear broken.</td>
+      <td>Sept. 2014: Request for Pick-Up (warranty will be extended to March 2015)</td>
     </tr>
     <tr>
       <td>red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab)</td>
-      <td></td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014. Left shoulder gear and right hip gear broken </td>
+      <td>Sept. 2014: Request for Pick-Up (warranty will be extended to March 2015)</td>
     </tr>
   </tbody>
 </table>
@@ -125,7 +125,7 @@
       <td>NaoQi old</td>
       <td>old</td>
       <td>At lab</td>
-      <td>Has a Hokuyo Laser Range Finder attached</td>
+      <td>Has a Hokuyo Laser Range Finder detached</td>
     </tr>
     <tr>
       <td>nao1</td>
@@ -133,23 +133,25 @@
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
       <td>To summer school in Bonn</td>
-      <td></td>
+      <td>Koen: Bhuman zet standaard de network discovery uit na een installatie. Ik heb als het goed is gisteren de network discovery aangezet van Nao1. Als het niet zo is dan is het ip adress: 192.168.3.25
+
+Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wanneer je status doet, zeg maar). Ik had het even tijdelijk uitgezet om iets te proberen. </td>
     </tr>
     <tr>
       <td>nao2</td>
       <td>ALDT1109F003084</td>
-      <td>NaoQi + NaoTH</td>
+      <td>NaoQi2.1.0.19</td>
       <td>v4</td>
       <td>At lab</td>
-      <td></td>
+      <td>Cant be reached with Choregraphe 1.14.5</td>
     </tr>
     <tr>
       <td>nao3</td>
       <td>ALDT1109F003084</td>
-      <td>NaoQi + NaoTH</td>
+      <td>?</td>
       <td>v4</td>
       <td>At Aldebaran for <a href="https://github.com/IntelligentRoboticsLab/dnt/issues/63">issue #63</a></td>
-      <td></td>
+      <td>Instable Lan Port. Sept. 2014: Request for Pickup</td>
     </tr>
     <tr>
       <td>nao4</td>
