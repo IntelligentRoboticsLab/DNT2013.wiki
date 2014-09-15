@@ -106,7 +106,7 @@
     <tr>
       <td>Bleu</td>
       <td>(stuck on body)</td>
-      <td>NaoQi old</td>
+      <td>NaoQi V1.14.1</td>
       <td>old</td>
       <td>At lab</td>
       <td></td>
@@ -114,7 +114,7 @@
     <tr>
       <td>Rouge</td>
       <td>ALDE000026B05</td>
-      <td>NaoQi old</td>
+      <td>NaoQi v1.14.5</td>
       <td>old</td>
       <td>At lab</td>
       <td></td>
