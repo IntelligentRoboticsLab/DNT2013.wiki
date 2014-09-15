@@ -109,7 +109,7 @@
       <td>NaoQi V1.14.1</td>
       <td>old</td>
       <td>At lab</td>
-      <td></td>
+      <td>Dutch voice</td>
     </tr>
     <tr>
       <td>Rouge</td>
