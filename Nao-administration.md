@@ -159,7 +159,7 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
       <td>NaoQi</td>
       <td>v4</td>
       <td>At Aldebaran for <a href="https://github.com/IntelligentRoboticsLab/dnt/issues/64">issue #64</a></td>
-      <td></td>
+      <td>Sept. 2014: tested fine</td>
     </tr>
     <tr>
       <td>nao5</td>
@@ -190,8 +190,8 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
       <td>ALDT1109F004505</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>At lab</td>
-      <td></td>
+      <td>Sept. 2014: request for pickup</td>
+      <td>Head processor hot, rinkling noise inside, maybe broken ventilator</td>
     </tr>
     <tr>
       <td>nao9</td>
