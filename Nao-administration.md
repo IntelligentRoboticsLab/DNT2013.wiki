@@ -87,6 +87,20 @@
       <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014. Left shoulder gear and right hip gear broken </td>
       <td>Sept. 2014: Request for Pick-Up (warranty will be extended to March 2015)</td>
     </tr>
+<tr>
+      <td>Diamond</td>
+      <td>ALDR1312N008133</td>
+      <td>H24, v5</td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK</td>
+      <td>One year warranty until Sept 2015</td>
+    </tr>
+<tr>
+      <td>Emerald</td>
+      <td>ALDR1312N008210</td>
+      <td>H24, v5</td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK</td>
+      <td>One year warranty until Sept 2015</td>
+    </tr>
   </tbody>
 </table>
 
@@ -200,6 +214,22 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
       <td>v4</td>
       <td>At lab</td>
       <td></td>
+    </tr>
+<tr>
+      <td>nao10</td>
+      <td>ALDT1132N008005</td>
+      <td>NaoQi 2.1.0.19</td>
+      <td>v5</td>
+      <td>At lab</td>
+      <td>Warranty until Sept 2015</td>
+    </tr>
+<tr>
+      <td>nao11</td>
+      <td>ALDT1132N008157</td>
+      <td>NaoQi 2.1.0.19</td>
+      <td>v5</td>
+      <td>At lab</td>
+      <td>Warranty until Sept 2015</td>
     </tr>
   </tbody>
 </table>
