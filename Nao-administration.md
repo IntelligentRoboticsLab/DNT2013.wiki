@@ -98,7 +98,7 @@
       <td>Emerald</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK</td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia</td>
       <td>One year warranty until Sept 2015</td>
     </tr>
   </tbody>
