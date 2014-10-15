@@ -42,15 +42,15 @@
       <td>magenta</td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
-      <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips.</td>
-      <td>Old name: Wind. Sept. 2014: Request for Pick-Up (without warranty).</td>
+      <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips. Serviced by Aldebaran in Oct 2014 (without warranty). </td>
+      <td>Old name: Wind. Wakes up correctly. Tai Chi OK</td>
     </tr>
     <tr>
       <td>purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Does not turn on, but both hip gears do not look good</td>
-      <td>Old name: BugsBunny. Sept. 2014: Request for Pick-Up (without warranty).</td>
+      <td>At lab. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty)</td>
+      <td>Old name: BugsBunny. Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck.</td>
     </tr>
     <tr>
       <td>cyan</td>
