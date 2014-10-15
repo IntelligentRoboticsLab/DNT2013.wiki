@@ -21,29 +21,29 @@
       <td>Rouge</td>
       <td>ALDR0902C0100353 </td>
       <td>H25, v3+</td>
-      <td>At lab; "does not work" according to Arnoud but Tai-Chi routine works fine (17-02-2014)</td>
+      <td>At lab</td>
       <td></td>
     </tr>
     <tr>
       <td>white</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>At lab. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing.</td>
-      <td>Old name: Overmind. Sept. 2014: Request for Pick-Up (without warranty).</td>
+      <td>At lab. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty).</td>
+      <td>Old name: Overmind. Tested Oct. 2014: Tai Chi OK.</td>
     </tr>
     <tr>
       <td>green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Should be tested with Adam-head. Tested with Nao3 head: both hip gears broken.</td>
-      <td>Old name: Henk. Sept. 2014: Request for Pick-Up (without warranty).</td>
+      <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken. Serviced by Aldebaran in Oct 2014 (without warranty).</td>
+      <td>Old name: Henk. Tested Oct. 2014: Tai Chi OK.</td>
     </tr>
     <tr>
       <td>magenta</td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
       <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips. Serviced by Aldebaran in Oct 2014 (without warranty). </td>
-      <td>Old name: Wind. Wakes up correctly. Tai Chi OK</td>
+      <td>Old name: Wind. Tested Oct. 2014: Wakes up correctly. Tai Chi OK</td>
     </tr>
     <tr>
       <td>purple</td>
@@ -56,7 +56,7 @@
       <td>cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part spilts open) , left hip looks fishy.</td>
+      <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced.</td>
       <td>Old name: Duncan. Warranty expired Jan 2014.</td>
     </tr>
     <tr>
@@ -77,15 +77,15 @@
       <td>blue</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
-      <td>At lab. Tested Sept. 2014. Left hip gear broken.</td>
-      <td>Sept. 2014: Request for Pick-Up (warranty will be extended to March 2015)</td>
+      <td>At lab. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014 </td>
+      <td>Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015)</td>
     </tr>
     <tr>
       <td>red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014. Left shoulder gear and right hip gear broken </td>
-      <td>Sept. 2014: Request for Pick-Up (warranty will be extended to March 2015)</td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014. Left shoulder gear and right hip gear broken. Serviced by Aldebaran in Oct 2014.</td>
+      <td>Tested Oct. 2014: (warranty  extended to March 2015)</td>
     </tr>
 <tr>
       <td>Diamond</td>
