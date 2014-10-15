@@ -146,7 +146,7 @@
       <td>ALDT1109F003035</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
-      <td>To summer school in Bonn</td>
+      <td>At lab</td>
       <td>Koen: Bhuman zet standaard de network discovery uit na een installatie. Ik heb als het goed is gisteren de network discovery aangezet van Nao1. Als het niet zo is dan is het ip adress: 192.168.3.25
 
 Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wanneer je status doet, zeg maar). Ik had het even tijdelijk uitgezet om iets te proberen. </td>
@@ -157,7 +157,7 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
       <td>NaoQi2.1.0.19</td>
       <td>v4</td>
       <td>At lab</td>
-      <td>Cant be reached with Choregraphe 1.14.5</td>
+      <td>Can not be reached with Choregraphe 1.14.5</td>
     </tr>
     <tr>
       <td>nao3</td>
@@ -172,7 +172,7 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
       <td>ALDT1109F003034</td>
       <td>NaoQi</td>
       <td>v4</td>
-      <td>At Aldebaran for <a href="https://github.com/IntelligentRoboticsLab/dnt/issues/64">issue #64</a></td>
+      <td>At lab</td>
       <td>Sept. 2014: tested fine</td>
     </tr>
     <tr>
