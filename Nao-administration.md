@@ -202,10 +202,10 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
     <tr>
       <td>nao8</td>
       <td>ALDT1109F004505</td>
-      <td>NaoQi + NaoTH</td>
+      <td>NaoQi 1.14.5</td>
       <td>v4</td>
-      <td>Sept. 2014: request for pickup</td>
-      <td>Head processor hot, rinkling noise inside, maybe broken ventilator</td>
+      <td>Sept. 2014: broken ventilator, repaired by Aldebaran</td>
+      <td>Tested, could connect wirelessly</td>
     </tr>
     <tr>
       <td>nao9</td>
