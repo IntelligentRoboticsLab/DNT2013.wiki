@@ -162,10 +162,10 @@ Op dit moment is bij hem bhuman not running (dat geen dat je te zien krijgt wann
     <tr>
       <td>nao3</td>
       <td>ALDT1109F003084</td>
-      <td>?</td>
+      <td>NaoQi 1.14.5</td>
       <td>v4</td>
-      <td>At Aldebaran for <a href="https://github.com/IntelligentRoboticsLab/dnt/issues/63">issue #63</a></td>
-      <td>Instable Lan Port. Sept. 2014: Request for Pickup</td>
+      <td></td>
+      <td>At lab. Oct 2014 board replaced by Aldebaran</td>
     </tr>
     <tr>
       <td>nao4</td>
