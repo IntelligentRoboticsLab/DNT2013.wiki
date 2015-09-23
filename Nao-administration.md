@@ -203,7 +203,7 @@
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
       <td>Sept. 2014: broken ventilator, repaired by Aldebaran</td>
-      <td>Tested, could connect wirelessly, that seems OK now (Sep 2015). Keeps asking for reboot.</td>
+      <td>Tested, could connect wirelessly, that seems OK now (Sep 2015). Keeps asking for reboot. Activated automatic update NaoQi.</td>
     </tr>
     <tr>
       <td>nao9</td>
@@ -216,7 +216,7 @@
 <tr>
       <td>nao10</td>
       <td>ALDT1132N008005</td>
-      <td>NaoQi 2.1.2</td>
+      <td>NaoQi 2.1.3</td>
       <td>v5</td>
       <td>At lab</td>
       <td>Warranty until Sept 2015</td>
