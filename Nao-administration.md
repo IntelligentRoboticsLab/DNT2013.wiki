@@ -163,7 +163,7 @@
       <td>B-Human + DNT Iran Open 2015 </td>
       <td>v4</td>
       <td>At lab. Oct 2014 board replaced by Aldebaran</td>
-      <td>Marked with usb-port broken</td>
+      <td>Marked with usb-port broken. IP-address unknown, so can only be flashed by removing network card.</td>
     </tr>
     <tr>
       <td>nao4</td>
