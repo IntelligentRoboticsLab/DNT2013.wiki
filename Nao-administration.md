@@ -25,67 +25,67 @@
       <td>Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>white</td>
+      <td>White</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
       <td>At lab. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty).</td>
       <td>Old name: Overmind. Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>green</td>
+      <td>Green</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
       <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken. Serviced by Aldebaran in Oct 2014 (without warranty).</td>
       <td>Old name: Henk. Tested Oct. 2014: Tai Chi OK. Marked with Broken Ankle. Right ankle reset. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK</td>
     </tr>
     <tr>
-      <td>magenta</td>
+      <td>Magenta</td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
       <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips. Serviced by Aldebaran in Oct 2014 (without warranty). </td>
       <td>Old name: Wind. Tested Oct. 2014: Wakes up correctly. Tai Chi OK. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>purple</td>
+      <td>Purple</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
       <td>At lab. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty)</td>
       <td>Old name: BugsBunny. Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>cyan</td>
+      <td>Cyan</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
       <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced.</td>
       <td>Old name: Duncan. Warranty expired Jan 2014. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>yellow</td>
+      <td>Yellow</td>
       <td>ALDR1108E003051</td>
       <td>H21</td>
       <td>Back to Delft</td>
       <td>Delft robot</td>
     </tr>
     <tr>
-      <td>orange</td>
+      <td>Orange</td>
       <td>ALDR1109F002910</td>
       <td>H21</td>
       <td>Back to Delft</td>
       <td>Delft robot</td>
     </tr>
     <tr>
-      <td>blue</td>
+      <td>Blue</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
       <td>At lab. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014 </td>
       <td>Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>red</td>
+      <td>Red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014. Left shoulder gear and right hip gear broken. Serviced by Aldebaran in Oct 2014. To be serviced by Aldebaran in Sep 2015.</td>
-      <td>Tested Oct. 2014: (warranty  extended to March 2015). Tested Sep. 2015: Cannot have weight on left knee. </td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee.</td>
+      <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. </td>
     </tr>
 <tr>
       <td>Diamond</td>
@@ -142,7 +142,7 @@
       <td>Has a Hokuyo Laser Range Finder detached</td>
     </tr>
     <tr>
-      <td>nao1</td>
+      <td>Nao1</td>
       <td>ALDT1109F003035</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
@@ -150,7 +150,7 @@
       <td> </td>
     </tr>
     <tr>
-      <td>nao2</td>
+      <td>Nao2</td>
       <td>ALDT1109F003084</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
@@ -158,15 +158,15 @@
       <td>Can not be reached with Choregraphe 1.14.5</td>
     </tr>
     <tr>
-      <td>nao3</td>
+      <td>Nao3</td>
       <td>ALDT1109F003084</td>
       <td>B-Human + DNT Iran Open 2015 </td>
       <td>v4</td>
-      <td>At lab. Oct 2014 board replaced by Aldebaran</td>
-      <td>Marked with usb-port broken. IP-address unknown, so can only be flashed by removing network card.</td>
+      <td>At lab. Oct 2014 board replaced by Aldebaran. Dec 2015 usb-port serviced by Aldebaran</td>
+      <td>Marked with usb-port repaired.</td>
     </tr>
     <tr>
-      <td>nao4</td>
+      <td>Nao4</td>
       <td>ALDT1109F003034</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
@@ -174,7 +174,7 @@
       <td>Sept. 2014: tested fine</td>
     </tr>
     <tr>
-      <td>nao5</td>
+      <td>Nao5</td>
       <td>ALDT1109F002966</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
@@ -182,7 +182,7 @@
       <td></td>
     </tr>
     <tr>
-      <td>nao6</td>
+      <td>Nao6</td>
       <td>ALDT1109F003087</td>
       <td>NaoQi + NaoTH</td>
       <td>v4</td>
@@ -190,7 +190,7 @@
       <td></td>
     </tr>
     <tr>
-      <td>nao7</td>
+      <td>Nao7</td>
       <td>ALDT1109F003036</td>
       <td>NaoQi v1.14.5</td>
       <td>v4</td>
@@ -198,7 +198,7 @@
       <td></td>
     </tr>
     <tr>
-      <td>nao8</td>
+      <td>Nao8</td>
       <td>ALDT1109F004505</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
@@ -206,7 +206,7 @@
       <td>Tested, could connect wirelessly, that seems OK now (Sep 2015). Keeps asking for reboot. Activated automatic update NaoQi.</td>
     </tr>
     <tr>
-      <td>nao9</td>
+      <td>Nao9</td>
       <td>ALDT1109F004506</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
@@ -214,7 +214,7 @@
       <td></td>
     </tr>
 <tr>
-      <td>nao10</td>
+      <td>Nao10</td>
       <td>ALDT1132N008005</td>
       <td>NaoQi 2.1.3</td>
       <td>v5</td>
@@ -222,7 +222,7 @@
       <td>Warranty until Sept 2015</td>
     </tr>
 <tr>
-      <td>nao11</td>
+      <td>Nao11</td>
       <td>ALDT1132N008157</td>
       <td>NaoQi 2.1.2</td>
       <td>v5</td>
