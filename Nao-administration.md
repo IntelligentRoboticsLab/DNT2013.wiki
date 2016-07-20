@@ -25,11 +25,11 @@
       <td>Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>White</td>
+      <td>White / Jenny</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>At lab. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty).</td>
-      <td>Old name: Overmind. Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK.</td>
+      <td>Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body)</td>
+      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
       <td>Green</td>
