@@ -46,11 +46,11 @@
       <td>Old name: Wind. Tested Oct. 2014: Wakes up correctly. Tai Chi OK. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>Purple</td>
+      <td>Purple / Patterson</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>At lab. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty)</td>
-      <td>Old name: BugsBunny. Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK.</td>
+      <td>At lab. Reported to have a stiff right knee after the RoboCup 2016, but Tai Chi tested OK, so not serviced. </td>
+      <td>Old name: BugsBunny. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty). Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK. Tested July 2016: Tai Chi OK</td>
     </tr>
     <tr>
       <td>Cyan</td>
