@@ -28,8 +28,8 @@
       <td>White / Jenny / Patterson</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td></td>
-      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp OK</td>
+      <td>Back from Aldebaran. Tested Sep. 5, 2016 with TaiChi. Executed well, although some clicks can be heard.</td>
+      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK</td>
     </tr>
     <tr>
       <td>Green</td>
