@@ -39,7 +39,7 @@
       <td>Old name: Henk. Tested Oct. 2014: Tai Chi OK. Marked with Broken Ankle. Right ankle reset. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK</td>
     </tr>
     <tr>
-      <td>Magenta</td>
+      <td>Magenta /nao4 </td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
       <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips. Serviced by Aldebaran in Oct 2014 (without warranty). </td>
@@ -74,11 +74,11 @@
       <td>Delft robot</td>
     </tr>
     <tr>
-      <td>Blue</td>
+      <td>Blue /nao9</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
-      <td>At lab. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014 </td>
-      <td>Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sep. 2015: Tai Chi OK.</td>
+      <td>Nominated for pickup-request Dec 2016. </td>
+      <td>Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014  </td>
     </tr>
     <tr>
       <td>Red</td>
@@ -166,12 +166,12 @@
       <td>Marked with usb-port repaired.</td>
     </tr>
     <tr>
-      <td>Nao4</td>
+      <td>Nao4 / Princess Beep Bop</td>
       <td>ALDT1109F003034</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
-      <td>At lab</td>
-      <td>Sept. 2014: tested fine</td>
+      <td>Nominated for pickup-request Dec. 2016.</td>
+      <td>Tested Dec. 2016. Boot process 100%. Crashes when ethernet-cable is connected (even after being flashed). Sept. 2014: tested fine</td>
     </tr>
     <tr>
       <td>Nao5</td>
