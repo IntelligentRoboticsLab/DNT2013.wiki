@@ -74,7 +74,7 @@
       <td>Delft robot</td>
     </tr>
     <tr>
-      <td>Blue /nao9</td>
+      <td>Blue /Bertha / nao9</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
       <td>Nominated for pickup-request Dec 2016. </td>
