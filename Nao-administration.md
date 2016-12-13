@@ -32,11 +32,11 @@
       <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK</td>
     </tr>
     <tr>
-      <td>Green</td>
+      <td>Green / Carlos / nao5</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>Back from Aldebaran. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken. Serviced by Aldebaran in Oct 2014 (without warranty).</td>
-      <td>Old name: Henk. Tested Oct. 2014: Tai Chi OK. Marked with Broken Ankle. Right ankle reset. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK</td>
+      <td>Nominated for pickup-request Dec 2016.</td>
+      <td>Old name: Henk. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK. Tested Oct. 2014: Tai Chi OK. Serviced by Aldebaran in Oct 2014 (without warranty). Marked with Broken Ankle. Right ankle reset. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken.</td>
     </tr>
     <tr>
       <td>Magenta /nao4 </td>
@@ -100,6 +100,12 @@
       <td>H24, v5</td>
       <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia</td>
       <td>One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015).</td>
+<tr>
+      <td>Amber / Mio / nao15</td>
+      <td>ALDR1312N090181</td>
+      <td>H24, v5</td>
+      <td>Arrived 2 April 2016. Nominated for pickup-request Dec 2016.</td>
+      <td>Blocked right shoulder pitch.</td>
     </tr>
   </tbody>
 </table>
@@ -221,13 +227,21 @@
       <td>At lab</td>
       <td>Warranty until Sept 2015</td>
     </tr>
-<tr>
+    <tr>
       <td>Nao11</td>
       <td>ALDT1132N008157</td>
       <td>NaoQi 2.1.2</td>
       <td>v5</td>
       <td>At lab</td>
       <td>Warranty until Sept 2015</td>
+    </tr>
+    <tr>
+      <td>Nao15</td>
+      <td>ALDT1312N090190</td>
+      <td></td>
+      <td>v5</td>
+      <td>At lab</td>
+      <td>Arrived April 2016</td>
     </tr>
   </tbody>
 </table>
