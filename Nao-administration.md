@@ -104,8 +104,8 @@
       <td>Amber / Mio / nao15</td>
       <td>ALDR1312N090181</td>
       <td>H24, v5</td>
-      <td>Arrived 2 April 2016. Nominated for pickup-request Dec 2016.</td>
-      <td>Blocked right shoulder pitch.</td>
+      <td>Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
+      <td>Repaired for blocked right shoulder pitch (Dec 2016).</td>
     </tr>
   </tbody>
 </table>
