@@ -25,7 +25,7 @@
       <td>Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>White / Jenny / Patterson</td>
+      <td>White / Jenny / Patterson / nao3</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
       <td>Send to Aldebaran again. Tested Sep. 5, 2016 with TaiChi. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup.</td>
