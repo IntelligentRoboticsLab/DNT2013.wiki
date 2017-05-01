@@ -88,18 +88,18 @@
       <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. </td>
     </tr>
 <tr>
-      <td>Diamond</td>
+      <td>Diamond </td>
       <td>ALDR1312N008133</td>
       <td>H24, v5</td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK</td>
-      <td>One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK.</td>
+      <td></td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
 <tr>
-      <td>Emerald</td>
+      <td>Emerald / Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia</td>
-      <td>One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015).</td>
+      <td>April 2017: Falls after a few steps.</td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015).</td>
 <tr>
       <td>Amber / Mio / nao15</td>
       <td>ALDR1312N090181</td>
