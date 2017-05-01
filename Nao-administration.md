@@ -56,8 +56,8 @@
       <td>Cyan / Nao2</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced.</td>
-      <td>Old name: Duncan. Warranty expired Jan 2014. Tested Sep. 2015: Tai Chi OK.</td>
+      <td>April 2017: Offset in Hip YawPitch.</td>
+      <td>Old name: Duncan. Warranty expired Jan 2014. Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
       <td>Yellow</td>
@@ -77,8 +77,8 @@
       <td>Blue /Bertha / nao9</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
-      <td>Nominated for pickup-request Dec 2016. </td>
-      <td>Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014  </td>
+      <td>April 2017: weak right leg </td>
+      <td>Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014. Nominated for pickup-request Dec 2016.  </td>
     </tr>
     <tr>
       <td>Red</td>
