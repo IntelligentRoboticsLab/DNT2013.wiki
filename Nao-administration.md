@@ -28,15 +28,15 @@
       <td>White / Jenny / Patterson / nao3</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>Send to Aldebaran again. Tested Sep. 5, 2016 with TaiChi. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup.</td>
-      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK</td>
+      <td>April 2017: Left knee broken.</td>
+      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup.</td>
     </tr>
     <tr>
       <td>Green / Carlos / nao5</td>
       <td>ALDR1008E001502</td>
       <td>H21, v3.3</td>
-      <td>Nominated for pickup-request Dec 2016.</td>
-      <td>Old name: Henk. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK. Tested Oct. 2014: Tai Chi OK. Serviced by Aldebaran in Oct 2014 (without warranty). Marked with Broken Ankle. Right ankle reset. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken.</td>
+      <td>April 2017: Left knee stuck.</td>
+      <td>Old name: Henk. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK. Tested Oct. 2014: Tai Chi OK. Serviced by Aldebaran in Oct 2014 (without warranty). Marked with Broken Ankle. Right ankle reset. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken. Nominated for pickup-request Dec 2016.</td>
     </tr>
     <tr>
       <td>Magenta /nao4 </td>
