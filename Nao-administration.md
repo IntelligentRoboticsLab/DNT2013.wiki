@@ -53,7 +53,7 @@
       <td>Old name: BugsBunny. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty). Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK. Tested July 2016: Tai Chi OK</td>
     </tr>
     <tr>
-      <td>Cyan</td>
+      <td>Cyan / Nao2</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
       <td>Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced.</td>
