@@ -77,28 +77,28 @@
       <td>Blue /Bertha / nao9</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
-      <td>April 2017: weak right leg </td>
+      <td>April 2017: weak right leg. Warranty extended to 21/04/2018</td>
       <td>Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014. Nominated for pickup-request Dec 2016.  </td>
     </tr>
     <tr>
       <td>Red</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee.</td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee. Warranty extended to 21/04/2018</td>
       <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. </td>
     </tr>
 <tr>
       <td>Diamond </td>
       <td>ALDR1312N008133</td>
       <td>H24, v5</td>
-      <td></td>
+      <td>Warranty extended to 25/09/2017</td>
       <td>Arrived 29 Sept 2014. Tai Chi OK. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
 <tr>
       <td>Emerald / Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>April 2017: Falls after a few steps.</td>
+      <td>April 2017: Falls after a few steps. Warranty extended to 25/09/2017</td>
       <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015).</td>
 <tr>
       <td>Amber / Mio / nao15</td>
@@ -106,6 +106,20 @@
       <td>H24, v5</td>
       <td>Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
       <td>Repaired for blocked right shoulder pitch (Dec 2016).</td>
+    </tr>
+    <tr>
+      <td>Tom / nao16</td>
+      <td>ALDR1312N290036</td>
+      <td>H24, v5</td>
+      <td>Arrived July 2017. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Jerry/ nao17</td>
+      <td>ALDR1312N290059</td>
+      <td>H24, v5</td>
+      <td>Arrived July 2017. Warranty 2 years.</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
@@ -242,6 +256,20 @@
       <td>v5</td>
       <td>At lab</td>
       <td>Arrived April 2016</td>
+    </tr>
+<tr>
+      <td>Nao16</td>
+      <td>ALDT1312N290054</td>
+      <td>H24, v5</td>
+      <td>Arrived July 2017. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nao17</td>
+      <td>ALDT1312N290059</td>
+      <td>H24, v5</td>
+      <td>Arrived July 2017. Warranty 2 years.</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
