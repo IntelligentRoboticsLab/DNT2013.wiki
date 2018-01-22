@@ -119,7 +119,7 @@
       <td>ALDR1312N290059</td>
       <td>H24, v5</td>
       <td>Arrived July 2017. Warranty 2 years.</td>
-      <td></td>
+      <td>Jan 2018: cracking hips, can no longer stand up. Request for pickup.</td>
     </tr>
   </tbody>
 </table>
