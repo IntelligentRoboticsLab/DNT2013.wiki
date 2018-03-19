@@ -25,7 +25,7 @@
       <td>Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
-      <td>Cyan / Nao2</td>
+      <td>Cyan / DownyJr / Nao2</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
       <td>April 2017: Offset in Hip YawPitch.</td>
@@ -35,11 +35,11 @@
       <td>White / Jenny / Patterson / nao3</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>April 2017: Left knee broken.</td>
-      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup.</td>
+      <td>March 2018: Asked Technology department to replace left leg with that one of Patterson</td>
+      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup. April 2017: Left knee broken.</td>
     </tr>
     <tr>
-      <td>Magenta /nao4 </td>
+      <td>Magenta / Princess BeeBoop / nao4 </td>
       <td>ALDR1008E001528</td>
       <td>H21, v3.3</td>
       <td>At lab. Tested Sept. 2014: both hip gears broken, including left shoulder gear. And fractures on the side of the body above the hips. Serviced by Aldebaran in Oct 2014 (without warranty). </td>
@@ -56,7 +56,7 @@
       <td>Purple / Patterson</td>
       <td>ALDR1008E001529</td>
       <td>H21, v3.3</td>
-      <td>At lab. Reported to have a stiff right knee after the RoboCup 2016, but Tai Chi tested OK, so not serviced. </td>
+      <td>March 2018: Head stuck and walks on right heel. Reported to have a stiff right knee after the RoboCup 2016, but Tai Chi tested OK, so not serviced. </td>
       <td>Old name: BugsBunny. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty). Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK. Tested July 2016: Tai Chi OK</td>
     </tr>
         <tr>
@@ -74,6 +74,13 @@
       <td>Delft robot</td>
     </tr>
     <tr>
+      <td>Red / Barathon / nao9</td>
+      <td>ALDR1109F004567</td>
+      <td>H24, v4</td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee. Warranty extended to 21/04/2018</td>
+      <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. March 2018: weak ankle.</td>
+    </tr>
+    <tr>
       <td>Blue /Bertha / nao9</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
@@ -81,24 +88,17 @@
       <td>Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014. Nominated for pickup-request Dec 2016.  </td>
     </tr>
     <tr>
-      <td>Red</td>
-      <td>ALDR1109F004567</td>
-      <td>H24, v4</td>
-      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee. Warranty extended to 21/04/2018</td>
-      <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. </td>
-    </tr>
-<tr>
-      <td>Diamond </td>
+      <td>Diamond / Julia / Nao10 </td>
       <td>ALDR1312N008133</td>
       <td>H24, v5</td>
-      <td>Warranty extended to 25/09/2017</td>
+      <td>March 2018: Problems with foot sensor and shoulder. Warranty extended to 25/09/2017</td>
       <td>Arrived 29 Sept 2014. Tai Chi OK. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
 <tr>
-      <td>Emerald / Nao11</td>
+      <td>Emerald / Brooke / Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>April 2017: Falls after a few steps. Warranty extended to 25/09/2017</td>
+      <td>March 2018: Bad walk, pickup request (out of warrenty). April 2017: Falls after a few steps. Warranty extended to 25/09/2017</td>
       <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015).</td>
 <tr>
       <td>Amber / Mio / nao15</td>
