@@ -122,6 +122,20 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>Arrived July 2017. Warranty 2 years.</td>
       <td>Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran.</td>
     </tr>
+    <tr>
+      <td>Wall-E/ nao18</td>
+      <td>ALDR1312N007223</td>
+      <td>H24, v5</td>
+      <td>Arrived March 28, 2018. Hired for 6 months.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Eva/ nao19</td>
+      <td>ALDR1312N007121</td>
+      <td>H24, v5</td>
+      <td>Arrived March 28, 2018. Hired for 6 months.</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -270,6 +284,20 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>ALDT1312N290059</td>
       <td>H24, v5</td>
       <td>Arrived July 2017. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>Nao18</td>
+      <td>ALDT1312N007195</td>
+      <td>H24, v5</td>
+      <td>Arrived March 28, 2018. Hired for 6 months.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Nao19</td>
+      <td>ALDT1312N007163</td>
+      <td>H24, v5</td>
+      <td>Arrived March 28, 2018. Hired for 6 months.</td>
       <td></td>
     </tr>
   </tbody>
