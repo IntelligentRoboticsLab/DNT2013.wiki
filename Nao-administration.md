@@ -275,28 +275,32 @@ Request for PickUp on hot left shoulder (March 2018).</td>
 <tr>
       <td>Nao16</td>
       <td>ALDT1312N290054</td>
-      <td>H24, v5</td>
+      <td></td>
+      <td>v5</td>
       <td>Arrived July 2017. Warranty 2 years.</td>
       <td></td>
     </tr>
     <tr>
       <td>Nao17</td>
       <td>ALDT1312N290059</td>
-      <td>H24, v5</td>
+      <td></td>
+      <td>v5</td>
       <td>Arrived July 2017. Warranty 2 years.</td>
       <td></td>
     </tr>
 <tr>
       <td>Nao18</td>
       <td>ALDT1312N007195</td>
-      <td>H24, v5</td>
+      <td></td>
+      <td>v5</td>
       <td>Arrived March 28, 2018. Hired for 6 months.</td>
       <td></td>
     </tr>
     <tr>
       <td>Nao19</td>
       <td>ALDT1312N007163</td>
-      <td>H24, v5</td>
+      <td></td>
+      <td>v5</td>
       <td>Arrived March 28, 2018. Hired for 6 months.</td>
       <td></td>
     </tr>
