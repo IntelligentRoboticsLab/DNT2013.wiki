@@ -136,6 +136,20 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>Arrived March 28, 2018. Hired for 6 months.</td>
       <td></td>
     </tr>
+<tr>
+      <td>Sam/ nao20</td>
+      <td></td>
+      <td>H24, v6</td>
+      <td>Arrived June, 2018. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>Moos/ nao21</td>
+      <td></td>
+      <td>H24, v6</td>
+      <td>Arrived June, 2018. Warranty 2 years.</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
