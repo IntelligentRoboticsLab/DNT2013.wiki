@@ -326,7 +326,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td></td>
     </tr>
 <tr>
-      <td>Moos/ nao21</td>
+      <td>nao21</td>
       <td>P0000074A03S83I00027</td>
       <td>v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
