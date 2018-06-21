@@ -138,14 +138,14 @@ Request for PickUp on hot left shoulder (March 2018).</td>
     </tr>
 <tr>
       <td>Sam/ nao20</td>
-      <td></td>
+      <td>P0000073A03S84F00018</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
       <td></td>
     </tr>
 <tr>
       <td>Moos/ nao21</td>
-      <td></td>
+      <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
       <td></td>
@@ -316,6 +316,20 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td></td>
       <td>v5</td>
       <td>Arrived March 28, 2018. Hired for 6 months.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>nao20</td>
+      <td>P0000074A03S84F00015</td>
+      <td>v6</td>
+      <td>Arrived June, 2018. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>Moos/ nao21</td>
+      <td>P0000074A03S83I00027</td>
+      <td>v6</td>
+      <td>Arrived June, 2018. Warranty 2 years.</td>
       <td></td>
     </tr>
   </tbody>
