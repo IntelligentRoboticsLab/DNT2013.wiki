@@ -113,7 +113,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>ALDR1312N290036</td>
       <td>H24, v5</td>
       <td>Arrived July 2017. Warranty 2 years.</td>
-      <td></td>
+      <td>Sept 4, 2018: right ankle roll broken. Request for pickup.</td></td>
     </tr>
     <tr>
       <td>Jerry/ nao17</td>
@@ -130,11 +130,11 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td></td>
     </tr>
     <tr>
-      <td>Eva/ nao19</td>
+      <td>Eve/ nao19</td>
       <td>ALDR1312N007121</td>
       <td>H24, v5</td>
       <td>Arrived March 28, 2018. Hired for 6 months.</td>
-      <td></td>
+      <td>Sept 4, 2018: left knee pitch broken. Request for pickup.</td>
     </tr>
 <tr>
       <td>Sam/ nao20</td>
