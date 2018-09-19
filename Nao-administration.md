@@ -98,8 +98,8 @@
       <td>Emerald / Brooke / Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>March 2018: Bad walk, pickup request (out of warrenty). April 2017: Falls after a few steps. Warranty extended to 25/09/2017</td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015).</td>
+      <td>September 2018: tested by Douwe. </td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015). April 2017: Falls after a few steps. Warranty extended to 25/09/2017. March 2018: Bad walk, pickup request (out of warrenty). September 2018: Returned, lower camera, and several joints in arms and legs replaced</td>
 <tr>
       <td>Amber / Mio / nao15</td>
       <td>ALDR1312N090181</td>
