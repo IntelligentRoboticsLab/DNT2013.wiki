@@ -212,7 +212,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>B-Human + DNT Iran Open 2015 </td>
       <td>v4</td>
       <td>At lab. Oct 2014 board replaced by Aldebaran. Dec 2015 usb-port serviced by Aldebaran</td>
-      <td>Marked with usb-port repaired.</td>
+      <td>Marked with usb-port repaired. Ventilator removed, used for Jerry.</td>
     </tr>
     <tr>
       <td>Nao4 / Princess Beep Bop</td>
@@ -276,7 +276,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>NaoQi 2.1.2</td>
       <td>v5</td>
       <td>At lab</td>
-      <td>Warranty until Sept 2015</td>
+      <td>Warranty until Sept 2015. Oct 2018 ventilator replaced by old V3 ventilator from Jenny.</td>
     </tr>
     <tr>
       <td>Nao15</td>
