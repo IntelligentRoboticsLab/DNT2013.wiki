@@ -91,15 +91,15 @@
       <td>Diamond / Julia / Nao10 </td>
       <td>ALDR1312N008133</td>
       <td>H24, v5</td>
-      <td>March 2018: Problems with foot sensor and shoulder. Warranty extended to 25/09/2017</td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK.</td>
+      <td>February 2019: Left shoulder pitch stuck. Pickup request.</td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. March 2018: Problems with foot sensor and shoulder. Warranty extended to 25/09/2017</td>
     </tr>
 <tr>
       <td>Emerald / Brooke / Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>September 2018: tested by Douwe. </td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015). April 2017: Falls after a few steps. Warranty extended to 25/09/2017. March 2018: Bad walk, pickup request (out of warrenty). September 2018: Returned, lower camera, and several joints in arms and legs replaced</td>
+      <td>February 2019: Brooke main board broken. Pickup request. </td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015). April 2017: Falls after a few steps. Warranty extended to 25/09/2017. March 2018: Bad walk, pickup request (out of warrenty). September 2018: Returned, lower camera, and several joints in arms and legs replaced. September 2018: tested by Douwe.</td>
 <tr>
       <td>Amber / Mio / nao15</td>
       <td>ALDR1312N090181</td>
@@ -112,15 +112,15 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>Tom / nao16</td>
       <td>ALDR1312N290036</td>
       <td>H24, v5</td>
-      <td>Arrived July 2017. Warranty 2 years.</td>
-      <td>Sept 4, 2018: right ankle roll broken. Request for pickup.</td></td>
+      <td>February 2019: right shoulder pitch stuck. Pickup request.</td>
+      <td>Sept 4, 2018: right ankle roll broken. Request for pickup. Arrived July 2017. Warranty 2 years.</td></td>
     </tr>
     <tr>
       <td>Jerry/ nao17</td>
       <td>ALDR1312N290059</td>
       <td>H24, v5</td>
-      <td>Arrived July 2017. Warranty 2 years.</td>
-      <td>Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran.</td>
+      <td>February 2019: Both arms of Jerrry with low stiffness. Pickup request. </td>
+      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran.</td>
     </tr>
     <tr>
       <td>Wall-E/ nao18</td>
