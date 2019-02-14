@@ -84,8 +84,8 @@
       <td>Blue /Bertha / nao9</td>
       <td>ALDR1109F004786</td>
       <td>H24, v4</td>
-      <td>April 2017: weak right leg. Warranty extended to 21/04/2018</td>
-      <td>Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014. Nominated for pickup-request Dec 2016.  </td>
+      <td>February 2019: left shoulder pitch broken. Request for pickup.</td>
+      <td>April 2017: weak right leg. Warranty extended to 21/04/2018. Tested Dec. 2016. Only partly booting, some strange noises and crash (also with functional head). Tested Sep. 2015: Tai Chi OK. Tested Oct. 2014:  Tai Chi OK (warranty extended to March 2015). Blue is marked with hot elbow. Tested Sept. 2014. Left hip gear broken. Serviced by Aldebaran in Oct 2014. Nominated for pickup-request Dec 2016.  </td>
     </tr>
     <tr>
       <td>Diamond / Julia / Nao10 </td>
