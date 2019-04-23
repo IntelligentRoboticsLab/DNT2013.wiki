@@ -150,6 +150,20 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
       <td></td>
     </tr>
+<tr>
+      <td>Phineas / nao22</td>
+      <td>P0000073B00S8C700011</td>
+      <td>H24, v6</td>
+      <td>Arrived April, 2019. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>Ferb/ nao23</td>
+      <td>P0000073A06S91300024</td>
+      <td>H24, v6</td>
+      <td>Arrived April, 2019. Warranty 2 years.</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -334,8 +348,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
     </tr>
 <tr>
       <td>nao22 (Phineas)</td>
-      <td>P0000073B00S8C700011(Body)
-P0000074A04S8C700011(Head)
+      <td>P0000074A04S8C700011
 </td>
       <td>v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
@@ -343,8 +356,7 @@ P0000074A04S8C700011(Head)
     </tr>
 <tr>
       <td>nao23 (Ferb)</td>
-      <td>P0000073A06S91300024(Body)
-P0000074A04S91300023(Head)
+      <td>P0000074A04S91300023(Head)
 </td>
       <td>v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
