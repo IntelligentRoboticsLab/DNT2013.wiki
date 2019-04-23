@@ -335,6 +335,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
 <tr>
       <td>nao20</td>
       <td>P0000074A03S84F00015</td>
+      <td></td>
       <td>v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
       <td></td>
@@ -342,22 +343,23 @@ Request for PickUp on hot left shoulder (March 2018).</td>
 <tr>
       <td>nao21</td>
       <td>P0000074A03S83I00027</td>
+      <td></td>
       <td>v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
       <td></td>
     </tr>
 <tr>
-      <td>nao22 (Phineas)</td>
-      <td>P0000074A04S8C700011
-</td>
+      <td>nao22</td>
+      <td>P0000074A04S8C700011</td>
+      <td></td>
       <td>v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
       <td></td>
     </tr>
 <tr>
-      <td>nao23 (Ferb)</td>
-      <td>P0000074A04S91300023(Head)
-</td>
+      <td>nao23</td>
+      <td>P0000074A04S91300023</td>
+      <td></td>
       <td>v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
       <td></td>
