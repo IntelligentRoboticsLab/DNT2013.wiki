@@ -148,7 +148,7 @@ Request for PickUp on hot left shoulder (March 2018).</td>
       <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td></td>
+      <td>Sep 2019, broken top-camera, request for pickup</td>
     </tr>
 <tr>
       <td>Phineas / nao22</td>
