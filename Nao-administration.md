@@ -106,7 +106,7 @@
       <td>H24, v5</td>
       <td>Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
       <td>Repaired for blocked right shoulder pitch (Dec 2016).
-Request for PickUp on hot left shoulder (March 2018).</td>
+Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of warrenty) for two broken knies (Sep 2019)</td>
     </tr>
     <tr>
       <td>Tom / nao16</td>
