@@ -28,15 +28,15 @@
       <td>Cyan / DownyJr / Nao2</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
-      <td>April 2017: Offset in Hip YawPitch.</td>
-      <td>Old name: Duncan. Warranty expired Jan 2014. Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced. Tested Sep. 2015: Tai Chi OK.</td>
+      <td>Replaced in 2021 for Nao24</td>
+      <td>Old name: Duncan. Warranty expired Jan 2014. Serviced in Feb 2014 by Aldebaran. Tested Sept. 2014. Still functional. Left Arm broken (white part splits open), left hip looks fishy. Not serviced. Tested Sep. 2015: Tai Chi OK. April 2017: Offset in Hip YawPitch.</td>
     </tr>
     <tr>
       <td>White / Jenny / Patterson / nao3</td>
       <td>ALDR1008E001511</td>
       <td>H21, v3.3</td>
-      <td>March 2018: Asked Technology department to replace left leg with that one of Patterson</td>
-      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup. April 2017: Left knee broken.</td>
+      <td>Replaced in 2021 for Nao25</td>
+      <td>Old name: Overmind. Sticky chest button, left arm gear broken, right hip gear broken, right leg and right feet button missing. Serviced by Aldebaran in Oct 2014 (without warranty). Tested Oct. 2014: Tai Chi OK. Tested Sep. 2015: Tai Chi OK. Serviced by Aldebaran in July 2016 (without warranty). Chestboard replacement (couldn't find body). Tested Sep. 2016: WakeUp & TaiChi OK. Executed well, although some clicks can be heard. After sending video with clicks, Aldebaran asked for a pickup. April 2017: Left knee broken. March 2018: Asked Technology department to replace left leg with that one of Patterson</td>
     </tr>
     <tr>
       <td>Magenta / Princess BeeBoop / nao4 </td>
@@ -217,7 +217,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDT1109F003084</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>In 2021 replaced for Nao24/td>
       <td>Can not be reached with Choregraphe 1.14.5</td>
     </tr>
     <tr>
@@ -225,8 +225,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDT1109F003084</td>
       <td>B-Human + DNT Iran Open 2015 </td>
       <td>v4</td>
-      <td>At lab. Oct 2014 board replaced by Aldebaran. Dec 2015 usb-port serviced by Aldebaran</td>
-      <td>Marked with usb-port repaired. Ventilator removed, used for Jerry.</td>
+      <td>In 2021 replaced for Nao25</td>
+      <td>Marked with usb-port repaired. Ventilator removed, used for Jerry. Oct 2014 board replaced by Aldebaran. Dec 2015 usb-port serviced by Aldebaran</td>
     </tr>
     <tr>
       <td>Nao4 / Princess Beep Bop</td>
