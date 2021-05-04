@@ -217,7 +217,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDT1109F003084</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
-      <td>In 2021 replaced for Nao24/td>
+      <td>In 2021 replaced for Nao24</td>
       <td>Can not be reached with Choregraphe 1.14.5</td>
     </tr>
     <tr>
