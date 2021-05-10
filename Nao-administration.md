@@ -209,15 +209,15 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDT1109F003035</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>Ventilator removed, used for Jerry. Replaced in 2021 for Nao24</td>
       <td> </td>
     </tr>
     <tr>
       <td>Nao2</td>
-      <td>ALDT1109F003084</td>
+      <td>ALDT1109F003033</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
-      <td>In 2021 replaced for Nao24</td>
+      <td>In 2021 replaced for Nao25</td>
       <td>Can not be reached with Choregraphe 1.14.5</td>
     </tr>
     <tr>
@@ -225,8 +225,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDT1109F003084</td>
       <td>B-Human + DNT Iran Open 2015 </td>
       <td>v4</td>
-      <td>In 2021 replaced for Nao25</td>
-      <td>Marked with usb-port repaired. Ventilator removed, used for Jerry. Oct 2014 board replaced by Aldebaran. Dec 2015 usb-port serviced by Aldebaran</td>
+      <td>In Lab</td>
+      <td>Marked with usb-port repaired.  Oct 2014 board replaced by Aldebaran. Dec 2015 usb-port serviced by Aldebaran</td>
     </tr>
     <tr>
       <td>Nao4 / Princess Beep Bop</td>
