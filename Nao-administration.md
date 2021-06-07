@@ -165,14 +165,14 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td></td>
     </tr>
 <tr>
-      <td nao24</td>
+      <td> nao24</td>
       <td>P0000073A09S9800028</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years.</td>
       <td></td>
     </tr>
 <tr>
-      <td nao25</td>
+      <td> nao25</td>
       <td>P0000073A10S9BH00033</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years.</td>
