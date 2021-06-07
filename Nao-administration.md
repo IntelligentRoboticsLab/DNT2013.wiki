@@ -164,6 +164,20 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>Arrived April, 2019. Warranty 2 years.</td>
       <td></td>
     </tr>
+<tr>
+      <td nao24</td>
+      <td>P0000073A09S9800028</td>
+      <td>H24, v6</td>
+      <td>Arrived June, 2021. Warranty 3 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td nao25</td>
+      <td>P0000073A10S9BH00033</td>
+      <td>H24, v6</td>
+      <td>Arrived June, 2021. Warranty 3 years.</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -362,6 +376,22 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td></td>
       <td>v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>nao24</td>
+      <td>P0000074A05S98900017</td>
+      <td></td>
+      <td>v6</td>
+      <td>Arrived June, 2021. Warranty 3 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>nao245/td>
+      <td>P0000074A06S9BH00015</td>
+      <td></td>
+      <td>v6</td>
+      <td>Arrived June, 2021. Warranty 3 years.</td>
       <td></td>
     </tr>
   </tbody>
