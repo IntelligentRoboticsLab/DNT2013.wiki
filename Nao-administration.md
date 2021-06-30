@@ -119,8 +119,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>Jerry/ nao17</td>
       <td>ALDR1312N290059</td>
       <td>H24, v5</td>
-      <td>February 2019: Both arms of Jerrry with low stiffness. Pickup request. </td>
-      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran.</td>
+      <td>NaoQi 2.1.4.13. June 2021. Tested Tai-Chi, succeeds with minimal support. Walked 0.5m without problems/td>
+      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran. February 2019: Both arms of Jerrry with low stiffness. Pickup request. </td>
     </tr>
     <tr>
       <td>Wall-E/ nao18</td>
@@ -165,14 +165,14 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td></td>
     </tr>
 <tr>
-      <td> nao24</td>
+      <td>Momo / nao24</td>
       <td>P0000073A09S9800028</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years.</td>
       <td></td>
     </tr>
 <tr>
-      <td> nao25</td>
+      <td>Appa / nao25</td>
       <td>P0000073A10S9BH00033</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years.</td>
