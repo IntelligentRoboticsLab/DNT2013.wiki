@@ -98,29 +98,29 @@
       <td>Emerald / Brooke / Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>February 2019: Brooke main board broken. Pickup request. </td>
-      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015). April 2017: Falls after a few steps. Warranty extended to 25/09/2017. March 2018: Bad walk, pickup request (out of warrenty). September 2018: Returned, lower camera, and several joints in arms and legs replaced. September 2018: tested by Douwe.</td>
+      <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
+      <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015). April 2017: Falls after a few steps. Warranty extended to 25/09/2017. March 2018: Bad walk, pickup request (out of warrenty). September 2018: Returned, lower camera, and several joints in arms and legs replaced. September 2018: tested by Douwe. February 2019: Brooke main board broken. Pickup request. </td>
 <tr>
       <td>Amber / Mio / nao15</td>
       <td>ALDR1312N090181</td>
       <td>H24, v5</td>
-      <td>Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
+      <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
       <td>Repaired for blocked right shoulder pitch (Dec 2016).
-Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of warrenty) for two broken knies (Sep 2019)</td>
+Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of warrenty) for two broken knies (Sep 2019). Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
     </tr>
     <tr>
       <td>Tom / nao16</td>
       <td>ALDR1312N290036</td>
       <td>H24, v5</td>
-      <td>February 2019: right shoulder pitch stuck. Pickup request.</td>
-      <td>Sept 4, 2018: right ankle roll broken. Request for pickup. Arrived July 2017. Warranty 2 years.</td></td>
+      <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
+      <td>Sept 4, 2018: right ankle roll broken. Request for pickup. Arrived July 2017. Warranty 2 years. February 2019: right shoulder pitch stuck. Pickup request.</td></td>
     </tr>
     <tr>
       <td>Jerry/ nao17</td>
       <td>ALDR1312N290059</td>
       <td>H24, v5</td>
-      <td>NaoQi 2.1.4.13. June 2021. Tested Tai-Chi, succeeds with minimal support. Walked 0.5m without problems/td>
-      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran. February 2019: Both arms of Jerrry with low stiffness. Pickup request. </td>
+      <td>July 2021: Borrowed to Nieuw Utrechts Toneel/td>
+      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran. February 2019: Both arms of Jerrry with low stiffness. Pickup request. NaoQi 2.1.4.13. June 2021. Tested Tai-Chi, succeeds with minimal support. Walked 0.5m without problems </td>
     </tr>
     <tr>
       <td>Wall-E/ nao18</td>
