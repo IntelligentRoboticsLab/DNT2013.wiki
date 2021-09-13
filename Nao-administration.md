@@ -119,7 +119,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>Jerry/ nao17</td>
       <td>ALDR1312N290059</td>
       <td>H24, v5</td>
-      <td>July 2021: Borrowed to Nieuw Utrechts Toneel/td>
+      <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
       <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran. February 2019: Both arms of Jerrry with low stiffness. Pickup request. NaoQi 2.1.4.13. June 2021. Tested Tai-Chi, succeeds with minimal support. Walked 0.5m without problems </td>
     </tr>
     <tr>
