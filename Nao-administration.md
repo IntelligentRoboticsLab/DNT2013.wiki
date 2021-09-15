@@ -95,16 +95,16 @@
       <td>Arrived 29 Sept 2014. Tai Chi OK. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. March 2018: Problems with foot sensor and shoulder. Warranty extended to 25/09/2017</td>
     </tr>
 <tr>
-      <td>Emerald / Brooke / Nao11</td>
+      <td>Emerald / Brooke / Zora/ Nao11</td>
       <td>ALDR1312N008210</td>
       <td>H24, v5</td>
-      <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
+      <td>September 2021: Back from Nieuw Utrechts Toneel</td>
       <td>Arrived 29 Sept 2014. Tai Chi OK. 2-6 Okt 2014 in Colombia. One year warranty until Sept 2015. Tested Sep. 2015: Tai Chi OK. Crack in  left hip after Bombay (Dec 2015). April 2017: Falls after a few steps. Warranty extended to 25/09/2017. March 2018: Bad walk, pickup request (out of warrenty). September 2018: Returned, lower camera, and several joints in arms and legs replaced. September 2018: tested by Douwe. February 2019: Brooke main board broken. Pickup request. </td>
 <tr>
       <td>Amber / Mio / nao15</td>
       <td>ALDR1312N090181</td>
       <td>H24, v5</td>
-      <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
+      <td>September 2021: Back from Nieuw Utrechts Toneel. Borrowed to ALASCA college.</td>
       <td>Repaired for blocked right shoulder pitch (Dec 2016).
 Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of warrenty) for two broken knies (Sep 2019). Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
     </tr>
