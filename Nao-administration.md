@@ -25,6 +25,13 @@
       <td>Tested Sep. 2015: Tai Chi OK.</td>
     </tr>
     <tr>
+      <td>Purple / Patterson / Nao 1</td>
+      <td>ALDR1008E001529</td>
+      <td>H21, v3.3</td>
+      <td>March 2018: Head stuck and walks on right heel. Reported to have a stiff right knee after the RoboCup 2016, but Tai Chi tested OK, so not serviced. </td>
+      <td>Old name: BugsBunny. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty). Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK. Tested July 2016: Tai Chi OK</td>
+    </tr>
+      <tr>
       <td>Cyan / DownyJr / Nao2</td>
       <td>ALDR1008E001504</td>
       <td>H21, v3.3</td>
@@ -52,13 +59,7 @@
       <td>April 2017: Left knee stuck.</td>
       <td>Old name: Henk. Tested Sep. 2015: Tai Chi OK. Move To OK. Stand Up OK. Tested Oct. 2014: Tai Chi OK. Serviced by Aldebaran in Oct 2014 (without warranty). Marked with Broken Ankle. Right ankle reset. Tested March 12 with TaiChi, fails on left knee. Tested with Nao3 head: both hip gears broken. Nominated for pickup-request Dec 2016.</td>
     </tr>
-    <tr>
-      <td>Purple / Patterson</td>
-      <td>ALDR1008E001529</td>
-      <td>H21, v3.3</td>
-      <td>March 2018: Head stuck and walks on right heel. Reported to have a stiff right knee after the RoboCup 2016, but Tai Chi tested OK, so not serviced. </td>
-      <td>Old name: BugsBunny. Serviced in Feb 2014 by Aldebaran. Does not turn on in Sept. 2014.  Serviced by Aldebaran in Oct 2014 (without warranty). Tested in Oct 2014. Wakes up correctly. Tai Chi OK. Battery stuck. Tested Sep. 2015: Tai Chi OK. Tested July 2016: Tai Chi OK</td>
-    </tr>
+    
         <tr>
       <td>Yellow</td>
       <td>ALDR1108E003051</td>
