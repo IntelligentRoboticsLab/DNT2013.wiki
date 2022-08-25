@@ -77,8 +77,8 @@
       <td>Red / Barathon / nao8</td>
       <td>ALDR1109F004567</td>
       <td>H24, v4</td>
-      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee. Warranty extended to 21/04/2018</td>
-      <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. March 2018: weak ankle. Borrowed by VU NLP</td>
+      <td>Serviced in Feb 2014 by Aldebaran for broken Neck (from reopening RoboLab). Tested Sept. 2014.  Serviced by Aldebaran in Oct 2014 for left shoulder gear and right hip gear broken. Serviced by Aldebaran in Dec 2015 on left knee. Warranty extended to 21/04/2018. Permanently borrowed by VU NLP</td>
+      <td>Warranty  extended to March 2015. Tested Jan. 2016: can standup and penalty shoot-out. March 2018: weak ankle. </td>
     </tr>
     <tr>
       <td>Blue /Bertha / nao9</td>
