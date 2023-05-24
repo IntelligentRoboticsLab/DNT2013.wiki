@@ -141,7 +141,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S84F00018</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>May 24, 2023: Body no longer boots after Reinforcement Experiment. Oct 28, 2019:  dark spot on upper camera, ankle blocked. Request for pickup.</td>
+      <td>May 24, 2023: Body no longer boots after Reinforcement Experiment. May 2, 2023: One time Repair at German Open RE. Oct 28, 2019:  dark spot on upper camera, ankle blocked. Request for pickup.</td>
     </tr>
 <tr>
       <td>Moos/ nao21</td>
