@@ -175,8 +175,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>Appa / nao25</td>
       <td>P0000073A10S9BH00033</td>
       <td>H24, v6</td>
-      <td>Arrived June, 2021. Warranty 3 years. May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
-      <td></td>
+      <td>Arrived June, 2021. Warranty 3 years. </td>
+      <td>May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
     </tr>
   </tbody>
 </table>
