@@ -178,6 +178,13 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>Arrived June, 2021. Warranty 3 years. </td>
       <td>May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
     </tr>
+<tr>
+      <td>... / nao26</td>
+      <td>P0000073A19S31C00026</td>
+      <td>H24, v6</td>
+      <td>Arrived June, 2023. Warranty 1 year. </td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -387,11 +394,19 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td></td>
     </tr>
 <tr>
-      <td>nao245/td>
+      <td>nao25>
       <td>P0000074A06S9BH00015</td>
       <td></td>
       <td>v6</td>
       <td>Arrived June, 2021. Warranty 3 years.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>nao26>
+      <td>P0000074A09S31C00026</td>
+      <td></td>
+      <td>v6</td>
+      <td>Arrived June, 2023. Warranty 1 year.</td>
       <td></td>
     </tr>
   </tbody>
