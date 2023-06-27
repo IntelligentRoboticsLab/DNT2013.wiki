@@ -179,7 +179,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
     </tr>
 <tr>
-      <td>... / nao26</td>
+      <td>Daphne / nao26</td>
       <td>P0000073A19S31C00026</td>
       <td>H24, v6</td>
       <td>Arrived June, 2023. Warranty 1 year. </td>
