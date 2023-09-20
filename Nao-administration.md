@@ -163,7 +163,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A06S91300024</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
-      <td>July 2021: Checkup for warranty at robocup, everything okay.</td>
+      <td>Sep 2023: Not enough stiffness at left ankle. Request for pickup.<br>
+          July 2021: Checkup for warranty at robocup, everything okay.</td>
     </tr>
 <tr>
       <td>Momo / nao24</td>
