@@ -148,7 +148,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>Sep 2023, broken right-ankle, request for pickup. <br>
+      <td>Dec 2023, back from repair. Tai Chi OK<br>
+          Sep 2023, broken right-ankle, request for pickup. <br>
           Sep 2019, broken top-camera, request for pickup</td>
     </tr>
 <tr>
@@ -193,7 +194,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A07S93B00027</td>
       <td>H24, v6</td>
       <td>Arrived Dec, 2023. Temporary replacement for Ferb. </td>
-      <td></td>
+      <td>Dec 2023. Tai Chi OK<br></td>
     </tr>
   </tbody>
 </table>
