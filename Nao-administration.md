@@ -423,9 +423,9 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
 <tr>
       <td> nao27</td>
       <td>P0000073A05S93B00035</td>
-      <td>H24, v6</td>
+      <td>H24</td>
+      <td>v6</td>
       <td>Arrived Dec, 2023. Temporary replacement for Ferb. </td>
-      <td></td>
     </tr>
   </tbody>
 </table>
