@@ -164,7 +164,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A06S91300024</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
-      <td>Sep 2023: Not enough stiffness at left ankle. Request for pickup.<br>
+      <td>Jan 2024: Back from repair. Tested with Tai Chi.<br>
+          Sep 2023: Not enough stiffness at left ankle. Request for pickup.<br>
           July 2021: Checkup for warranty at robocup, everything okay.</td>
     </tr>
 <tr>
@@ -195,7 +196,8 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
       <td>P0000073A07S93B00027</td>
       <td>H24, v6</td>
       <td>Arrived Dec, 2023. Temporary replacement for Ferb. </td>
-      <td>Dec 2023. Tai Chi OK<br></td>
+      <td>Dec 2023. Tai Chi OK<br>
+          Jan 2024 complains on several devices. </td>
     </tr>
   </tbody>
 </table>
