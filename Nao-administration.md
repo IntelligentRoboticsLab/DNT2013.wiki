@@ -148,7 +148,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>Dec 2023, back from repair. Tai Chi OK<br>
+      <td>Feb 2024, Left Foot board error, cannot wakeup. Request for pickup<br>
+          Dec 2023, back from repair. Tai Chi OK<br>
           Sep 2023, broken right-ankle, request for pickup. <br>
           Sep 2019, broken top-camera, request for pickup</td>
     </tr>
