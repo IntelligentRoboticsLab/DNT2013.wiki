@@ -182,7 +182,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A10S9BH00033</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years. </td>
-      <td>Jan. 15, 2024: Body no longer boots (wrong charger?!). Created Ticket at Aldebaran support.<br>
+      <td>Feb 1, 2024: Appa is back. Tested with Tai Chi - OK
+Jan. 15, 2024: Body no longer boots (wrong charger?!). Created Ticket at Aldebaran support.<br>
 May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
     </tr>
 <tr>
