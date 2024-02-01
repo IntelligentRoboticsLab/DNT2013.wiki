@@ -158,7 +158,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073B00S8C700011</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
-      <td>Jan. 2024: Left foot sensor looses contact. Still able to walk with NaoQi, if ENABLE_FOOT_CONTACT_PROTECTION is False. Tai Chi still OK<br>
+      <td>Feb. 2024: Left foot board communication error. Stiffness reduced to 0. Unable to standup.
+          Jan. 2024: Left foot sensor looses contact. Still able to walk with NaoQi, if ENABLE_FOOT_CONTACT_PROTECTION is False. Tai Chi still OK<br>
           July 2021: Checkup for warranty at robocup, everything okay.</td>
     </tr>
 <tr>
