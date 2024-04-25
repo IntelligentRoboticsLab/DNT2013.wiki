@@ -162,7 +162,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073B00S8C700011</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
-      <td>Feb. 2024: Left foot board communication error. Stiffness reduced to 0. Unable to standup.
+      <td>Apr. 2024: Could no longer be repaired, replaced by Perry.
+          Feb. 2024: Left foot board communication error. Stiffness reduced to 0. Unable to standup.
           Jan. 2024: Left foot sensor looses contact. Still able to walk with NaoQi, if ENABLE_FOOT_CONTACT_PROTECTION is False. Tai Chi still OK<br>
           July 2021: Checkup for warranty at robocup, everything okay.</td>
     </tr>
@@ -201,12 +202,15 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
     </tr>
   </tbody>
 <tr>
-      <td>Ferdinand / nao27</td>
-      <td>P0000073A07S93B00027</td>
+      <td><del>Ferdinand</del> Perry / nao27</td>
+      <td><del>P0000073A07S93B00027</del> P0000073A06S8CP00020 </td>
       <td>H24, v6</td>
-      <td>Arrived Dec, 2023. Temporary replacement for Ferb. </td>
-      <td>Dec 2023. Tai Chi OK<br>
-          Jan 2024 complains on several devices. </td>
+      <td>Perry arrived Apr. 2024. Permanent Replacement for Phineas.<br>
+          Ferdinand arrived Dec, 2023. Temporary replacement for Ferb. </td>
+      <td>March 2024. Ferdinand sent back.<br>
+          Jan 2024. Ferdinand complains on several devices.<br>
+          Dec 2023. Ferdinand Tai Chi OK<br>
+</td>
     </tr>
   </tbody>
 </table>
@@ -434,10 +438,11 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
     </tr>
 <tr>
       <td> nao27</td>
-      <td>P0000073A05S93B00035</td>
+      <td><del>P0000073A05S93B00035</del>P0000074A02S81F00020</td>
       <td>H24</td>
       <td>v6</td>
-      <td>Arrived Dec, 2023. Temporary replacement for Ferb. </td>
+      <td>Perry arrived Apr, 2024. Permanent replacement for Phineas.<br>
+          Ferdinand Arrived Dec, 2023. Temporary replacement for Ferb. </td>
     </tr>
   </tbody>
 </table>
