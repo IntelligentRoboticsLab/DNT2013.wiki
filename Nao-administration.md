@@ -438,7 +438,7 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
     </tr>
 <tr>
       <td> nao27</td>
-      <td><del>P0000073A05S93B00035</del>P0000074A02S81F00020</td>
+      <td><del>P0000073A05S93B00035</del><br>P0000074A02S81F00020</td>
       <td>H24</td>
       <td>v6</td>
       <td>Perry arrived Apr, 2024. Permanent replacement for Phineas.<br>
