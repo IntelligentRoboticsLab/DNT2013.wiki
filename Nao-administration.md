@@ -158,7 +158,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
           Sep 2019, broken top-camera, request for pickup</td>
     </tr>
 <tr>
-      <td>Phineas / nao22</td>
+      <td><del>Phineas</del> / nao22</td>
       <td>P0000073B00S8C700011</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
@@ -216,14 +216,14 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
       <td>Barbie / nao28</td>
       <td>P0000073A20S42L00016</td>
       <td>v6</td>
-      <td>Arrived Jun, 2024.</td>
+      <td>Arrived Jun, 2024. Warranty 2 years.</td>
       <td></td>
     </tr>
 <tr>
       <td>Ken / nao29</td>
       <td>P0000073A20S42L00015</td>
       <td>v6</td>
-      <td>Arrived Jun, 2024.</td>
+      <td>Arrived Jun, 2024. Warranty 2 years.</td>
       <td></td>
     </tr>
   </tbody>
