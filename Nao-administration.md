@@ -159,7 +159,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
     </tr>
 <tr>
       <td><del>Phineas</del> / nao22</td>
-      <td>P0000073B00S8C700011</td>
+      <td><del>P0000073B00S8C700011</del></td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
       <td>Apr. 2024: Could no longer be repaired, replaced by Perry.
