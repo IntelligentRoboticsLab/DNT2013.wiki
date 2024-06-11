@@ -212,6 +212,20 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
           Dec 2023. Ferdinand Tai Chi OK<br>
 </td>
     </tr>
+<tr>
+      <td>Barbie / nao28</td>
+      <td>P0000073A20S42L00016</td>
+      <td>v6</td>
+      <td>Arrived Jun, 2024.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td>Ken / nao29</td>
+      <td>P0000073A20S42L00015</td>
+      <td>v6</td>
+      <td>Arrived Jun, 2024.</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -443,6 +457,23 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
       <td>v6</td>
       <td>Perry arrived Apr, 2024. Permanent replacement for Phineas.<br>
           Ferdinand Arrived Dec, 2023. Temporary replacement for Ferb. </td>
+      <td></td>
+    </tr>
+<tr>
+      <td> nao28</td>
+      <td>P0000074A10S42L00016</td>
+      <td></td>
+      <td>v6</td>
+      <td>Arrived Jun, 2024.</td>
+      <td></td>
+    </tr>
+<tr>
+      <td> nao29</td>
+      <td>P0000074A10S42L00015</td>
+      <td></td>
+      <td>v6</td>
+      <td>Arrived Jun, 2024.</td>
+      <td></td>
     </tr>
   </tbody>
 </table>
