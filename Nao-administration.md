@@ -198,7 +198,7 @@ May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticke
       <td>P0000073A19S31C00026</td>
       <td>H24, v6</td>
       <td>Arrived June, 2023. Warranty 1 year. </td>
-      <td></td>
+      <td>Nov. 2024. Right ankle broken. Send in under warranty.</td>
     </tr>
   </tbody>
 <tr>
