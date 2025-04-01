@@ -141,7 +141,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S84F00018</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>Apr 2024, Repaired at German Open<br>
+      <td>March 2025: Ankle repaired at German Open. In addition some plastic parts of leg replaced.<br>
+          Apr 2024, Repaired at German Open<br>
           May 24, 2023: Body no longer boots after Reinforcement Experiment.<br>
           May 2, 2023: One time Repair at German Open RE. <br>
           Oct 28, 2019:  dark spot on upper camera, ankle blocked. Request for pickup.</td>
@@ -151,7 +152,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>Apr 2024, Repaired at German Open<br>
+      <td>March 2025, Cable connector repaired at German Open<br>
+          Apr 2024, Repaired at German Open<br>
           Feb 2024, Left Foot board error, cannot wakeup. Request for pickup<br>
           Dec 2023, back from repair. Tai Chi OK<br>
           Sep 2023, broken right-ankle, request for pickup. <br>
@@ -172,7 +174,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A06S91300024</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
-      <td>Apr 2024, Repaired at German Open<br>
+      <td>March 2025: Camera connection repaired at German Open<br>
+          Apr 2024, Repaired at German Open<br>
           Jan 2024: Back from repair. Tested with Tai Chi.<br>
           Sep 2023: Not enough stiffness at left ankle. Request for pickup.<br>
           July 2021: Checkup for warranty at robocup, everything okay.</td>
@@ -189,16 +192,18 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A10S9BH00033</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years. </td>
-      <td>Feb 1, 2024: Appa is back. Tested with Tai Chi - OK
-Jan. 15, 2024: Body no longer boots (wrong charger?!). Created Ticket at Aldebaran support.<br>
-May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
+      <td>March 2025. Ankle reparied at German Open.<br>
+          Feb 1, 2024: Appa is back. Tested with Tai Chi - OK
+          Jan. 15, 2024: Body no longer boots (wrong charger?!). Created Ticket at Aldebaran support.<br>
+          May 24, 2023: Body no longer boots after Reinforcement Experiment. Created Ticket at Aldebaran support.</td>
     </tr>
 <tr>
       <td>Daphne / nao26</td>
       <td>P0000073A19S31C00026</td>
       <td>H24, v6</td>
       <td>Arrived June, 2023. Warranty 1 year. </td>
-      <td>Nov. 2024. Right ankle broken. Send in under warranty.</td>
+      <td>March 2025. Ankle repaired on German Open.<br>
+         Nov. 2024. Right ankle broken. Send in under warranty.</td>
     </tr>
   </tbody>
 <tr>
