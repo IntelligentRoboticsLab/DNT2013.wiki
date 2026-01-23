@@ -228,7 +228,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>Ken / nao29</td>
       <td>P0000073A20S42L00015</td>
       <td>v6</td>
-      <td>Arrived Jun, 2024. Warranty 2 years.</td>
+      <td>Arrived Jun, 2024. Warranty 2 years. Sold to TUE in Jan, 2026</td>
       <td></td>
     </tr>
   </tbody>
@@ -340,7 +340,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDT1109F004506</td>
       <td>NaoQi 2.1.3</td>
       <td>v4</td>
-      <td>At lab</td>
+      <td>Sold to TUE in Jan, 2026</td>
       <td></td>
     </tr>
 <tr>
