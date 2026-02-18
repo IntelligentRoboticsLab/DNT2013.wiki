@@ -106,7 +106,7 @@
       <td>H24, v5</td>
       <td>September 2021: Back from Nieuw Utrechts Toneel. Borrowed to ALASCA college.</td>
       <td>Repaired for blocked right shoulder pitch (Dec 2016).
-Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of warrenty) for two broken knies (Sep 2019). Arrived 2 April 2016. Tai Chi OK in Jan 2017.</td>
+Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of warrenty) for two broken knies (Sep 2019). Arrived 2 April 2016. Tai Chi OK in Jan 2017. Feb 2026:  succesfull tested Tai-Chi.</td>
     </tr>
     <tr>
       <td>Tom / nao16</td>
@@ -120,7 +120,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDR1312N290059</td>
       <td>H24, v5</td>
       <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
-      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran. February 2019: Both arms of Jerrry with low stiffness. Pickup request. NaoQi 2.1.4.13. June 2021. Tested Tai-Chi, succeeds with minimal support. Walked 0.5m without problems </td>
+      <td>Arrived July 2017. Warranty 2 years. Jan 2018: cracking hips, can no longer stand up. Request for pickup, send to Aldebaran. February 2019: Both arms of Jerrry with low stiffness. Pickup request. NaoQi 2.1.4.13. June 2021. Tested Tai-Chi, succeeds with minimal support. Walked 0.5m without problems. Feb 2026:  succesfull tested Tai-Chi. </td>
     </tr>
     <tr>
       <td>Wall-E/ nao18</td>
