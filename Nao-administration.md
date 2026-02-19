@@ -113,7 +113,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDR1312N290036</td>
       <td>H24, v5</td>
       <td>July 2021: Borrowed to Nieuw Utrechts Toneel</td>
-      <td>Sept 4, 2018: right ankle roll broken. Request for pickup. Arrived July 2017. Warranty 2 years. February 2019: right shoulder pitch stuck. Pickup request.</td></td>
+      <td>Sept 4, 2018: right ankle roll broken. Request for pickup. Arrived July 2017. Warranty 2 years. February 2019: right shoulder pitch stuck. Pickup request. Feb 2026: after warming up, constant error in arm. Did not even try to test Thai-Chi.</td></td>
     </tr>
     <tr>
       <td>Jerry/ nao17</td>
