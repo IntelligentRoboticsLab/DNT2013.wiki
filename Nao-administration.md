@@ -141,7 +141,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S84F00018</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>March 2025: Ankle repaired at German Open. In addition some plastic parts of leg replaced.<br>
+      <td>March 2026: Open Ankle <br>
+          March 2025: Ankle repaired at German Open. In addition some plastic parts of leg replaced.<br>
           Apr 2024, Repaired at German Open<br>
           May 24, 2023: Body no longer boots after Reinforcement Experiment.<br>
           May 2, 2023: One time Repair at German Open RE. <br>
@@ -222,7 +223,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A20S42L00016</td>
       <td>v6</td>
       <td>Arrived Jun, 2024. Warranty 2 years.</td>
-      <td></td>
+      <td>March 2026: Head cannot be flashed.</td>
     </tr>
 <tr>
       <td>Ken / nao29</td>
