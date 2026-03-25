@@ -223,7 +223,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A20S42L00016</td>
       <td>v6</td>
       <td>Arrived Jun, 2024. Warranty 2 years.</td>
-      <td>March 2026: Head cannot be flashed.</td>
+      <td>March 2026: Head cannot be flashed. Barbie hips are not well calibrated, falling forwards.</td>
     </tr>
 <tr>
       <td>Ken / nao29</td>
