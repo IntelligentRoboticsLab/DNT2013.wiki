@@ -127,7 +127,7 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>ALDR1312N007223</td>
       <td>H24, v5</td>
       <td>Arrived March 28, 2018. Hired for 6 months.</td>
-      <td></td>
+      <td>June 29, 2021: no stiffness right hip roll</td>
     </tr>
     <tr>
       <td>Eve/ nao19</td>
@@ -203,7 +203,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A19S31C00026</td>
       <td>H24, v6</td>
       <td>Arrived June, 2023. Warranty 1 year. </td>
-      <td>March 2025. Ankle repaired on German Open.<br>
+      <td>July 2026: Under repair by Albeda.<br>
+         March 2025. Ankle repaired on German Open.<br>
          Nov. 2024. Right ankle broken. Send in under warranty.</td>
     </tr>
   </tbody>
@@ -223,7 +224,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A20S42L00016</td>
       <td>v6</td>
       <td>Arrived Jun, 2024. Warranty 2 years.</td>
-      <td>March 2026: Head cannot be flashed. Barbie hips are not well calibrated, falling forwards.</td>
+      <td>July 2026: Head cannot boot<br>
+          March 2026: Head cannot be flashed. Barbie hips are not well calibrated, falling forwards.</td>
     </tr>
 <tr>
       <td>Ken / nao29</td>
