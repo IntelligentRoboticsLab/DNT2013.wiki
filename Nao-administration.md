@@ -175,7 +175,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A06S91300024</td>
       <td>H24, v6</td>
       <td>Arrived April, 2019. Warranty 2 years.</td>
-      <td>March 2025: Camera connection repaired at German Open<br>
+      <td>July 2026: Tai-Chi and 1m walk OK<br>
+          March 2025: Camera connection repaired at German Open<br>
           Apr 2024, Repaired at German Open<br>
           Jan 2024: Back from repair. Tested with Tai Chi.<br>
           Sep 2023: Not enough stiffness at left ankle. Request for pickup.<br>
@@ -186,7 +187,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A09S9800028</td>
       <td>H24, v6</td>
       <td>Arrived June, 2021. Warranty 3 years. </td>
-      <td></td>
+      <td>July 2026: Tai-Chi and 1m walk OKish<br>
+      </td>
     </tr>
 <tr>
       <td>Appa / nao25</td>
