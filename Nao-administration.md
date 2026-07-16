@@ -141,7 +141,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S84F00018</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>March 2026: Open Ankle <br>
+      <td>July 2026: Can walk 1m, but left-arm fails, so no Tai-Chi.<br>
+          March 2026: <st>Open Ankle - probably Barbie's body with Sam head</st> <br>
           March 2025: Ankle repaired at German Open. In addition some plastic parts of leg replaced.<br>
           Apr 2024, Repaired at German Open<br>
           May 24, 2023: Body no longer boots after Reinforcement Experiment.<br>
@@ -153,7 +154,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>March 2025, Cable connector repaired at German Open<br>
+      <td>July 2026: Battery recharges fast<br>
+          March 2025, Cable connector repaired at German Open<br>
           Apr 2024, Repaired at German Open<br>
           Feb 2024, Left Foot board error, cannot wakeup. Request for pickup<br>
           Dec 2023, back from repair. Tai Chi OK<br>
@@ -205,7 +207,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A19S31C00026</td>
       <td>H24, v6</td>
       <td>Arrived June, 2023. Warranty 1 year. </td>
-      <td>July 2026: Under repair by Albeda.<br>
+      <td>July 2026: Tai-Chi and 1m a bit unstable, falling forwards/backwards. With enough support succeeds.
+         July 2026: <st>Under repair by Albeda - head at Albeda - body still here</st>.<br>
          March 2025. Ankle repaired on German Open.<br>
          Nov. 2024. Right ankle broken. Send in under warranty.</td>
     </tr>
@@ -216,7 +219,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>H24, v6</td>
       <td>Perry arrived Apr. 2024. Permanent Replacement for Phineas.<br>
           Ferdinand arrived Dec, 2023. Temporary replacement for Ferb. </td>
-      <td>March 2024. Ferdinand sent back.<br>
+      <td>July 2026: Cannot move, locked right knee.<br>
+          March 2024. Ferdinand sent back.<br>
           Jan 2024. Ferdinand complains on several devices.<br>
           Dec 2023. Ferdinand Tai Chi OK<br>
 </td>
