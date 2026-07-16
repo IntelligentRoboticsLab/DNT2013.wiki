@@ -154,7 +154,8 @@ Request for PickUp on hot left shoulder (March 2018). Request for Pickup (out of
       <td>P0000073A03S83I00012</td>
       <td>H24, v6</td>
       <td>Arrived June, 2018. Warranty 2 years.</td>
-      <td>July 2026: Battery recharges fast<br>
+      <td>July 2026: Tai-Chi fails on left arm. Could walk. DNT cannot move:  no feed-sensors and motor-malfunction.<br>
+          July 2026: Battery (July 2017) decharges fast. Marked as bad and replaced with a Jun 2023 battery<br>
           March 2025, Cable connector repaired at German Open<br>
           Apr 2024, Repaired at German Open<br>
           Feb 2024, Left Foot board error, cannot wakeup. Request for pickup<br>
